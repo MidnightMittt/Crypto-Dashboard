@@ -10,6 +10,7 @@ import { loadState, saveState, noteTransition, updatePosition, storeBackend, per
 import { computePerformance, performanceBreakdowns } from "@/lib/swing/journal";
 import { SwingOpportunity } from "@/lib/swing/types";
 import { fetchEquityDailyCandles, equitySymbols, equityPanelHealth } from "@/lib/providers/equityBars";
+import { checkRiskConstraints } from "@/lib/swing/risk";
 
 export const dynamic = "force-dynamic";
 /*
@@ -112,33 +113,6 @@ export async function GET(request: Request) {
         const msg = describeTransition(prev, o.state, o.asset, o.direction);
         state = noteTransition(state, o.id, o.state, msg).state;
 
-        /*
-         * AUTOMATIC PAPER MODE — off unless explicitly enabled.
-         *
-         * Every gate the manual path applies is applied here: confirmed state,
-         * no risk refusal, no opposing-direction conflict, and addPosition's
-         * own duplicate guard. The only difference is that no human pressed
-         * the button. PAPER ONLY — openPaperPosition touches no brokerage.
-         */
-        if (
-          state.config.autoPaper &&
-          o.state === "ENTRY_CONFIRMED" &&
-          !o.riskRefusal &&
-          !o.conflictsWith &&
-          o.sizing
-        ) {
-          const pos = openPaperPosition({ opportunity: o, bar, config: state.config });
-          if (pos) {
-            const res = addPosition(state, pos);
-            if (res.added) {
-              state = res.state;
-              state = noteTransition(
-                state, `${o.id}:auto`, "ACTIVE",
-                `${o.asset}: AUTO-PAPER opened ${o.direction} at ${pos.entryPrice.toFixed(2)}.`
-              ).state;
-            }
-          }
-        }
       }
       opportunities.push(...found);
     } catch (err) {
@@ -182,6 +156,45 @@ export async function GET(request: Request) {
   await saveState(state);
 
   const ranked = rankOpportunities(opportunities);
+
+  /*
+   * AUTOMATIC PAPER MODE — off unless explicitly enabled, and acting on the
+   * RANKED list rather than per-asset inside the scan loop.
+   *
+   * The first version opened positions as each asset was scanned. With 9
+   * crypto setups that was harmless; the moment 177 equities joined, the
+   * position cap would have been filled by whatever happened to be scanned
+   * first — effectively alphabetical order. A bot that takes the first five
+   * setups it sees is not ranking anything.
+   *
+   * Every gate the manual path applies still applies: confirmed, no risk
+   * refusal, no opposing-direction conflict, duplicate-guarded. PAPER ONLY.
+   */
+  if (state.config.autoPaper) {
+    for (const o of ranked) {
+      if (o.state !== "ENTRY_CONFIRMED" || o.riskRefusal || o.conflictsWith || !o.sizing) continue;
+      const mark = marks[o.asset];
+      if (mark == null) continue;
+      // Re-check risk against the CURRENT state — each open changes what the
+      // next one is allowed to be, and a stale check would let the cap drift.
+      const refusal = checkRiskConstraints({
+        asset: o.asset, direction: o.direction, riskReward: o.plan.riskRewardRatio,
+        sizing: o.sizing, config: state.config,
+        state: { openPositions: state.positions, realisedToday: 0, realisedThisWeek: 0 },
+      });
+      if (refusal) continue;
+      const bar = { t: o.builtAt, open: mark, high: mark, low: mark, close: mark, volumeUsd: 0 };
+      const pos = openPaperPosition({ opportunity: o, bar, config: state.config });
+      if (!pos) continue;
+      const res = addPosition(state, pos);
+      if (res.added) {
+        state = res.state;
+        state = noteTransition(state, `${o.id}:auto`, "ACTIVE",
+          `${o.asset}: AUTO-PAPER opened ${o.direction} at ${pos.entryPrice.toFixed(2)}.`).state;
+      }
+    }
+    await saveState(state);
+  }
   const live = state.positions.filter((p) => p.state === "ACTIVE" || p.state === "PARTIALLY_EXITED");
 
   return NextResponse.json({
