@@ -409,3 +409,114 @@ export function findAbcdCandidates(candles: Candle[], atrAbs: number, lookback =
   }
   return [...best.values()];
 }
+
+// ─────────────────────────────────────────────────────────────────────────
+// COMPLETION — the check this file was missing
+// ─────────────────────────────────────────────────────────────────────────
+
+/**
+ * ── WHY THIS SECTION EXISTS ─────────────────────────────────────────────
+ *
+ * `findCandidates` is a PROJECTOR, exactly as its header says: it finds
+ * X-A-B-C structures whose two known legs fit a spec and projects where D
+ * would complete. Point D has not happened. That is the correct design for a
+ * forward-looking tool, and it was then used by the long-horizon study as if
+ * it were a pattern-present flag — `findCandidates(...).length > 0`.
+ *
+ * The result, measured: **856 of 873 events (98%) had a "pattern".** A flag
+ * true almost always distinguishes nothing, and the register recorded
+ * harmonics as UNINFORMATIVE on exactly that basis. Eight specs times a 0.08
+ * leg tolerance times every pivot pair inside MAX_PIVOT_SPAN will nearly
+ * always fit something somewhere.
+ *
+ * `COMPLETION_TOLERANCE` was declared for this check and never used — dead
+ * since the file was written. This is its first use.
+ *
+ * A COMPLETED pattern requires four things the candidate does not:
+ *   1. D exists — a confirmed reversal pivot after C, of the alternating kind;
+ *   2. D landed ON a converging Fibonacci level, not merely inside the PRZ's
+ *      outer envelope (the envelope is the union of levels and is therefore
+ *      always wider than any of them);
+ *   3. the structure was never invalidated between C and D;
+ *   4. nothing is known before `completedAtT`, so a backtest cannot see the
+ *      completion until a trader could have.
+ */
+export interface CompletedHarmonic {
+  candidate: HarmonicCandidate;
+  /** The confirmed reversal pivot that completed the pattern. */
+  d: Pivot;
+  /** Which PRZ level D landed on. */
+  level: PrzLevel;
+  /** |D - level| as a fraction of the XA leg. <= COMPLETION_TOLERANCE. */
+  levelError: number;
+  /** Earliest instant the completion was knowable — d's own confirmation. */
+  completedAtT: number;
+  /** Bars from C to D. Patterns that take forever to complete are weaker. */
+  barsToComplete: number;
+  /** legQuality tightened by how precisely D hit its level. 0-1. */
+  quality: number;
+}
+
+/**
+ * Completed harmonic patterns, oldest completion first.
+ *
+ * Returns only patterns whose D has ALREADY printed and been confirmed. Use
+ * this to ask "did a harmonic pattern complete here?" — `findCandidates` for
+ * "where might one complete next?". Conflating the two is what made the
+ * factor uninformative.
+ */
+export function findCompleted(
+  candles: Candle[],
+  atrAbs: number,
+  lookback = PIVOT_LOOKBACK,
+): CompletedHarmonic[] {
+  const candidates = findCandidates(candles, atrAbs, lookback);
+  if (!candidates.length) return [];
+  const pivots = findPivots(candles, lookback);
+  const out: CompletedHarmonic[] = [];
+
+  for (const cand of candidates) {
+    const bullish = cand.direction === "bullish";
+    // D alternates from C: a bullish pattern completes on a LOW.
+    const wantKind = bullish ? "low" : "high";
+    const XA = Math.abs(cand.a.price - cand.x.price);
+    if (!(XA > 0)) continue;
+    const tol = COMPLETION_TOLERANCE * XA;
+
+    for (const d of pivots) {
+      if (d.index <= cand.c.index || d.kind !== wantKind) continue;
+
+      /*
+       * STRUCTURAL INVALIDATION, checked on the bars between C and D rather
+       * than on D alone. A bullish pattern whose price traded below X at any
+       * point before D is void — the structure the pattern was built on no
+       * longer exists — even if price later wandered back into the PRZ.
+       */
+      let voided = false;
+      for (let i = cand.c.index + 1; i <= d.index; i++) {
+        if (bullish ? candles[i].low < cand.invalidationPrice
+          : candles[i].high > cand.invalidationPrice) { voided = true; break; }
+      }
+      if (voided) break;   // and every LATER d is void too, so stop scanning
+
+      // D must land on a converging level, not merely inside the envelope.
+      let best: PrzLevel | null = null, bestErr = Infinity;
+      for (const lv of cand.prz.levels) {
+        const err = Math.abs(d.price - lv.price);
+        if (err < bestErr) { bestErr = err; best = lv; }
+      }
+      if (!best || bestErr > tol) continue;
+
+      out.push({
+        candidate: cand, d, level: best,
+        levelError: bestErr / XA,
+        completedAtT: d.knownAtT,
+        barsToComplete: d.index - cand.c.index,
+        quality: cand.legQuality * (1 - bestErr / tol),
+      });
+      break;   // the FIRST qualifying D completes the pattern; later ones are
+               // a different structure, not a second completion of this one.
+    }
+  }
+  return out.sort((a, b) => a.completedAtT - b.completedAtT);
+}
