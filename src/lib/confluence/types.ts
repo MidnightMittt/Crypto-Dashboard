@@ -256,8 +256,19 @@ export interface ConfluenceAssessment {
   setup: SetupType;
   /** The price area the evidence converges on. Null = no convergence found. */
   zone: ConvergenceZone | null;
-  /** How many INDEPENDENT locator groups converge. The gate, not a score. */
+  /** How many INDEPENDENT locator groups converge AT ONE PRICE. The gate. */
   independentLocatorGroups: number;
+  /**
+   * How many independent locator groups agree on the DIRECTION, wherever
+   * their levels sit. Exists so H3 of PREREG_confluence_engine.md can
+   * separate the engine's actual claim (co-located convergence) from the
+   * directional agreement a previous study already measured as flat. When
+   * this exceeds `independentLocatorGroups`, the evidence agrees but does
+   * NOT converge — the control case.
+   */
+  independentLocatorGroupsTotal: number;
+  /** ATR at the assessment bar, so a study can size a stop without recomputing. */
+  atrAbs: number;
   /** Confirmers aligned with the thesis, after damping. */
   confirmationScore: number;
   /** Confirmers against it. Reported, never netted silently. */

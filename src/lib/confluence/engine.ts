@@ -110,8 +110,16 @@ export function matchSetups(
 export function assessDirection(
   asset: string, daily: Candle[], direction: Direction,
   opts: { weekly?: Candle[]; monthly?: Candle[] } = {},
+  /**
+   * Pre-collected evidence, so `assess` can gather once and judge both
+   * directions against it. Collection is the expensive half — three
+   * timeframes of zone clustering plus trend lines, harmonics and fib — and
+   * at walk-forward scale doing it twice per bar doubles a study that
+   * already runs for an hour.
+   */
+  pre?: ReturnType<typeof collectEvidence>,
 ): ConfluenceAssessment | null {
-  const collected = collectEvidence(daily, opts);
+  const collected = pre ?? collectEvidence(daily, opts);
   if (!collected) return null;
   const { evidence, regime, price, atrAbs } = collected;
 
@@ -199,6 +207,9 @@ export function assessDirection(
   // ── GRADE. Deliberately not a score, and deliberately not monotone in
   //    the number of agreeing families. See types.ts. ──────────────────
   const independentLocatorGroups = zone ? zone.independentGroups.length : 0;
+  // Groups agreeing on DIRECTION regardless of where their levels sit.
+  const independentLocatorGroupsTotal = new Set(
+    locators.filter((e) => e.strength > 0.05).map((e) => DEPENDENCY_GROUP[e.family])).size;
   const limiting: string[] = [];
   if (!zone) limiting.push("no price area where independent evidence converges");
   else if (independentLocatorGroups < 2)
@@ -239,6 +250,7 @@ export function assessDirection(
 
   return {
     asset, direction, setup, zone, independentLocatorGroups,
+    independentLocatorGroupsTotal, atrAbs,
     confirmationScore, contradictionScore, priceConfirmed,
     regime: regimeName, regimeCompatible, grade, matrix, limiting,
   };
@@ -250,8 +262,10 @@ export function assess(
   opts: { weekly?: Candle[]; monthly?: Candle[] } = {},
 ): ConfluenceAssessment[] {
   const rank = { A: 3, B: 2, C: 1, NONE: 0 };
+  const pre = collectEvidence(daily, opts);
+  if (!pre) return [];
   return (["bullish", "bearish"] as Direction[])
-    .map((d) => assessDirection(asset, daily, d, opts))
+    .map((d) => assessDirection(asset, daily, d, opts, pre))
     .filter((x): x is ConfluenceAssessment => x !== null)
     .sort((a, b) => rank[b.grade] - rank[a.grade]
       || b.independentLocatorGroups - a.independentLocatorGroups);
