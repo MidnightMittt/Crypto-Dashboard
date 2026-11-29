@@ -149,6 +149,14 @@ export interface Evidence {
   timeframe: "4H" | "1D" | "1W" | "1M";
   /** Human-readable, shown in the matrix. No methodology prose. */
   label: string;
+  /**
+   * For structure evidence: independent swing touches that clustered into the
+   * zone. His thesis names "levels that have historical volume and reversal
+   * areas", and this is the reversal count. PREREG_touch_history.md.
+   */
+  touches?: number;
+  /** For structure evidence: the zone carries a volume-profile POC tag. */
+  volumeBacked?: boolean;
 }
 
 export type SetupType =
@@ -269,6 +277,10 @@ export interface ConfluenceAssessment {
   independentLocatorGroupsTotal: number;
   /** ATR at the assessment bar, so a study can size a stop without recomputing. */
   atrAbs: number;
+  /** Max swing touches among structure evidence INSIDE the zone. 0 if none. */
+  zoneTouches: number;
+  /** Any in-zone structure evidence carries a volume-profile POC tag. */
+  zoneVolumeBacked: boolean;
   /** Confirmers aligned with the thesis, after damping. */
   confirmationScore: number;
   /** Confirmers against it. Reported, never netted silently. */

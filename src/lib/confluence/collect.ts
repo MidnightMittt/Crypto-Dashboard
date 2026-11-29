@@ -79,6 +79,8 @@ export function collectEvidence(
         timeframe: tf,
         label: `${tf} ${kind} ${z.priceLow.toFixed(2)}-${z.priceHigh.toFixed(2)}` +
                ` (${z.reactionCount} touches, ${z.status})`,
+        touches: z.reactionCount,
+        volumeBacked: z.source === "volume-poc" || z.confluence.includes("volume-poc"),
       });
     }
   }

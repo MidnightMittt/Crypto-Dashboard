@@ -207,6 +207,15 @@ export function assessDirection(
   // ── GRADE. Deliberately not a score, and deliberately not monotone in
   //    the number of agreeing families. See types.ts. ──────────────────
   const independentLocatorGroups = zone ? zone.independentGroups.length : 0;
+  // His thesis's own criterion, recorded but NOT gated on. See
+  // PREREG_touch_history.md: the engine gates on family convergence, and
+  // whether it should gate on reversal history instead is the open question.
+  const inZoneStructure = zone
+    ? zone.members.filter((m) => m.family === "structure" && m.direction === direction)
+    : [];
+  const zoneTouches = inZoneStructure.length
+    ? Math.max(...inZoneStructure.map((m) => m.touches ?? 0)) : 0;
+  const zoneVolumeBacked = inZoneStructure.some((m) => m.volumeBacked === true);
   // Groups agreeing on DIRECTION regardless of where their levels sit.
   const independentLocatorGroupsTotal = new Set(
     locators.filter((e) => e.strength > 0.05).map((e) => DEPENDENCY_GROUP[e.family])).size;
@@ -250,7 +259,7 @@ export function assessDirection(
 
   return {
     asset, direction, setup, zone, independentLocatorGroups,
-    independentLocatorGroupsTotal, atrAbs,
+    independentLocatorGroupsTotal, atrAbs, zoneTouches, zoneVolumeBacked,
     confirmationScore, contradictionScore, priceConfirmed,
     regime: regimeName, regimeCompatible, grade, matrix, limiting,
   };
