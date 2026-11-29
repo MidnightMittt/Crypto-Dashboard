@@ -1,6 +1,7 @@
 import { Candle, atr, atrPctSeries } from "../technicals/indicators";
 import { SupportResistanceZone, buildMultiTimeframeStructure, zoneTier } from "../technicals/marketStructure";
 import { maTrendContext, assessConfluence, computeMovingAverages } from "../technicals/confluence";
+import { volumeRatio, obvTrend } from "../technicals/indicators";
 import { fibFromLastLeg } from "../technicals/fibonacci";
 import { buildTradePlan, TradeDirection } from "../signals/tradePlan";
 import { resampleToWeekly, resampleToMonthly } from "../technicals/resample";
@@ -59,36 +60,58 @@ const EMPTY_RISK_STATE: RiskState = { openPositions: [], realisedToday: 0, reali
  */
 function rankScore(parts: {
   familyCount: number;
-  htfAligned: boolean;
-  trendAgrees: boolean;
+  volumeConfirmed: boolean;
+  fibOnZone: boolean;
+  obvUp: boolean;
+  timeframe: string;
   distanceAtr: number;
   riskReward: number;
   triggerSatisfied: boolean;
 }): number {
-  let s = 0;
-  s += Math.min(parts.familyCount, 5) * 10;              // up to 50 — independent evidence
   /*
-   * THE higherTimeframe TERM WAS REMOVED 2026-11-28, by pre-registered rule.
+   * MODEL M3 — the first ranking in this project with out-of-sample support.
+   * PREREG_rating_v2.md, 1,399 events, temporal split WITHIN each asset class.
    *
-   * It awarded +12. A BTC-only, post-hoc diagnostic suggested the factor was
-   * strongly HARMFUL (11.1% win aligned vs 31.6% unaligned). A confirmatory
-   * out-of-sample test on the 8 assets that generated no part of that claim —
-   * BTC deliberately held out — did NOT replicate it:
+   *   TEST top quintile  +0.2016R   long +0.226 / short +0.173
+   *   the score this replaced        -0.0182R   long -0.032 / short -0.008
    *
-   *     aligned    n=117  win 20.5%
-   *     unaligned  n=160  win 22.5%     gap 2.0pp, gate required 10pp
-   *     3 of 8 assets agreed, gate required 6
+   * All five pre-registered gates passed, including the two-sided and
+   * both-asset-class clauses that failed the long-horizon study.
    *
-   * 277 deduplicated events, so this is a measured NO EFFECT rather than an
-   * underpowered one. PREREG_htf_alignment.md's rule for that case: remove
-   * the term, because a factor with no measured effect must not move a
-   * ranking. It is removed rather than inverted — inverting it would be
-   * acting on the BTC result the holdout just failed to confirm.
+   * WHY THESE WEIGHTS AND NOT THE OLD ONES:
+   *  · familyCount CAPPED AT 3. Measured non-monotonic — 3 families +0.127,
+   *    4 families -0.060. The old score rewarded up to 5, paying most for the
+   *    cell that performed worst.
+   *  · VOLUME, +20, the largest single term. The strongest conditioner
+   *    measured (+0.165 vs +0.013) and entirely absent from the old score.
+   *  · FIB ON ZONE, +15 (+0.141 vs +0.015).
+   *  · TIMEFRAME. 1D +10, 1W -10, 1M -20, following the measured ordering
+   *    (+0.085 / -0.078 / -0.571). This is the term that separated M3 from
+   *    M2 and it runs AGAINST the intuition that higher timeframes are
+   *    stronger — it is kept because it was measured, not because it reads well.
+   *  · TREND AGREEMENT IS GONE. It scored +10 and measures NEGATIVE
+   *    (-0.036 vs +0.104). Third time a trend-confirmation factor has pointed
+   *    the wrong way in this project.
+   *
+   * *** STILL NOT A WIN PROBABILITY. *** It orders setups; it does not state
+   * odds. And it ranks the entries of a strategy whose ungated expectancy is
+   * not established — a better ordering of unprofitable trades is still
+   * unprofitable. ON PROBATION pending a forward paper record.
+   *
+   * The last two terms are ACTIONABILITY, not quality: they were not part of
+   * the tested model and exist to float what can be acted on now to the top.
    */
-  if (parts.trendAgrees) s += 10;                         // MA context not fighting the trade
-  if (parts.triggerSatisfied) s += 15;                    // price has actually DONE something
-  if (Number.isFinite(parts.distanceAtr)) s += Math.max(0, 8 - parts.distanceAtr * 2); // actionability
-  s += Math.min(parts.riskReward, 5);                     // up to 5
+  let s = Math.min(parts.familyCount, 3) * 10;
+  if (parts.volumeConfirmed) s += 20;
+  if (parts.fibOnZone) s += 15;
+  if (parts.obvUp) s += 8;
+  if (parts.timeframe === "1D") s += 10;
+  else if (parts.timeframe === "1W") s -= 10;
+  else if (parts.timeframe === "1M") s -= 20;
+
+  if (parts.triggerSatisfied) s += 15;
+  if (Number.isFinite(parts.distanceAtr)) s += Math.max(0, 8 - parts.distanceAtr * 2);
+  s += Math.min(parts.riskReward, 5);
   return Math.max(0, Math.min(100, Math.round(s)));
 }
 
@@ -202,7 +225,11 @@ export function scanAsset(input: ScanInput): SwingOpportunity[] {
       quality: confluence.quality,
       htfAligned,
       score: rankScore({
-        familyCount: confluence.familyCount, htfAligned, trendAgrees,
+        familyCount: confluence.familyCount,
+        volumeConfirmed: (volumeRatio(daily) ?? 0) > 1.2,
+        fibOnZone: confluence.factors.some((f) => f.family === "fibonacci"),
+        obvUp: obvTrend(daily) === "up",
+        timeframe: candidate.timeframe,
         distanceAtr, riskReward: plan.riskRewardRatio, triggerSatisfied: trigger.satisfied,
       }),
       reasons,
