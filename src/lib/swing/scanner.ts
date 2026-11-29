@@ -33,6 +33,8 @@ import { SwingOpportunity, RiskConfig, DEFAULT_RISK_CONFIG, SwingSetupQuality } 
 
 export interface ScanInput {
   asset: string;
+  /** Defaults to crypto. Equities come from the ingested panel, not a live feed. */
+  assetClass?: "crypto" | "equity";
   /** Live daily candles (the 300-bar series). */
   daily: Candle[];
   fourH?: Candle[];
@@ -92,6 +94,7 @@ function rankScore(parts: {
 
 export function scanAsset(input: ScanInput): SwingOpportunity[] {
   const { asset, daily, fourH, deepDaily } = input;
+  const assetClass = input.assetClass ?? "crypto";
   const config = input.config ?? DEFAULT_RISK_CONFIG;
   const riskState = input.riskState ?? EMPTY_RISK_STATE;
   if (daily.length < 60) return [];
@@ -103,7 +106,15 @@ export function scanAsset(input: ScanInput): SwingOpportunity[] {
   const atrPct = atrSeries.length ? atrSeries[atrSeries.length - 1] : null;
 
   // Structure across every timeframe we can build.
-  const deep = deepDaily && deepDaily.length > daily.length ? deepDaily : null;
+  /*
+   * `>=` not `>`. Crypto passes a SEPARATE deep series (7 years) alongside a
+   * 300-bar live one, so `>` was the right test there. Equities have one
+   * series that is both — 300 adjusted sessions, which IS their deep history
+   * — and a strict `>` silently discarded it, costing them weekly structure
+   * entirely. The question is "is there enough history to resample", not "is
+   * this array longer than that one".
+   */
+  const deep = deepDaily && deepDaily.length >= daily.length ? deepDaily : null;
   const weekly = deep ? resampleToWeekly(deep).candles : undefined;
   const monthly = deep ? resampleToMonthly(deep).candles : undefined;
   const { zones } = buildMultiTimeframeStructure({ daily, fourH, weekly, monthly });
@@ -200,7 +211,7 @@ export function scanAsset(input: ScanInput): SwingOpportunity[] {
 
     out.push({
       id: opportunityId(asset, direction, candidate),
-      asset, direction, state, price, plan, targets, trigger, quality,
+      asset, assetClass, direction, state, price, plan, targets, trigger, quality,
       zone: candidate, confluence, trend, fib, distanceAtr,
       sizing, riskRefusal,
       conflictsWith: null,

@@ -96,6 +96,8 @@ export interface SwingOpportunity {
    */
   id: string;
   asset: string;
+  /** Crypto and equities behave differently — sessions, gaps, earnings — and the UI must not blend them. */
+  assetClass: "crypto" | "equity";
   direction: TradeDirection;
   state: SetupState;
   price: number;

@@ -9,6 +9,7 @@ import { describeTransition } from "@/lib/swing/lifecycle";
 import { loadState, saveState, noteTransition, updatePosition, storeBackend, persistenceHealthy, addPosition } from "@/lib/swing/store";
 import { computePerformance, performanceBreakdowns } from "@/lib/swing/journal";
 import { SwingOpportunity } from "@/lib/swing/types";
+import { fetchEquityDailyCandles, equitySymbols, equityPanelHealth } from "@/lib/providers/equityBars";
 
 export const dynamic = "force-dynamic";
 /*
@@ -63,13 +64,17 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const limit = Math.min(Number(url.searchParams.get("assets") ?? 4), ALL_ASSETS.length);
   const assets = ALL_ASSETS.filter((a) => !SWING_EXCLUDED.has(a)).slice(0, limit) as AssetSymbol[];
+  // Both classes by default. `?class=crypto` or `?class=equity` narrows it.
+  const cls = url.searchParams.get("class") ?? "both";
+  const includeEquities = cls === "both" || cls === "equity";
+  const includeCrypto = cls === "both" || cls === "crypto";
 
   let state = await loadState();
   const opportunities: SwingOpportunity[] = [];
   const marks: Record<string, number> = {};
   const failures: string[] = [];
 
-  for (const asset of assets) {
+  for (const asset of includeCrypto ? assets : []) {
     try {
       const [daily, fourH, deep] = await Promise.all([
         fetchOkxDailyCandles(asset),
@@ -142,6 +147,38 @@ export async function GET(request: Request) {
     }
   }
 
+  /*
+   * EQUITIES — from the ingested panel, and ONLY when it is fresh.
+   *
+   * No network: the panel is local JSON, so 125 symbols cost nothing next to
+   * one crypto deep-history fetch. The freshness gate is the point. A scanner
+   * emitting setups off three-week-old bars is the "stale or fabricated
+   * signals" failure, so when the panel is stale equities are omitted
+   * entirely and the reason is returned for the UI to show.
+   */
+  const panel = equityPanelHealth();
+  if (includeEquities && panel.fresh) {
+    for (const sym of equitySymbols()) {
+      try {
+        const { candles } = fetchEquityDailyCandles(sym);
+        // Below ~6 months there is not enough history to resample a weekly
+        // series, and a daily-only read is a different (weaker) product.
+        if (candles.length < 120) continue;
+        marks[sym] = candles[candles.length - 1].close;
+        opportunities.push(
+          ...scanAsset({
+            asset: sym, assetClass: "equity",
+            daily: candles, deepDaily: candles,
+            config: state.config,
+            riskState: { openPositions: state.positions, realisedToday: 0, realisedThisWeek: 0 },
+          })
+        );
+      } catch {
+        failures.push(sym);
+      }
+    }
+  }
+
   await saveState(state);
 
   const ranked = rankOpportunities(opportunities);
@@ -170,7 +207,13 @@ export async function GET(request: Request) {
       paper: computePerformance(state.positions, "paper"),
       breakdowns: performanceBreakdowns(state.positions),
     },
-    /** Equities are deliberately absent. See the Phase 4 report. */
-    equitiesAvailable: false,
+    equities: {
+      available: panel.fresh,
+      ageDays: Number(panel.ageDays.toFixed(2)),
+      adjusted: panel.adjusted,
+      symbols: panel.symbols,
+      sessions: panel.sessions,
+      reason: panel.reason,
+    },
   });
 }

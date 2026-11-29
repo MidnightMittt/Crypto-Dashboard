@@ -28,7 +28,7 @@ interface Target { price: number; basis: string; rMultiple: number; closeFractio
 interface Factor { family: string; detail: string; price?: number }
 
 interface Opportunity {
-  id: string; asset: string; direction: "long" | "short"; state: Stage; price: number;
+  id: string; asset: string; assetClass: "crypto" | "equity"; direction: "long" | "short"; state: Stage; price: number;
   plan: { entryLow: number; entryHigh: number; entryRef: number; stopPrice: number; stopBasis: string; entryBasis: string; riskRewardRatio: number };
   targets: Target[];
   trigger: { kind: string; description: string; satisfied: boolean; price: number | null };
@@ -65,7 +65,7 @@ interface Payload {
     };
     breakdowns: Record<string, Array<{ label: string; trades: number; winRatePct: number | null; netPnl: number; avgR: number | null; sufficient: boolean }>>;
   };
-  equitiesAvailable: boolean;
+  equities: { available: boolean; ageDays: number; adjusted: string; symbols: number; sessions: number; reason: string | null };
 }
 
 const money = (n: number | null | undefined, dp = 2) =>
@@ -101,11 +101,12 @@ export function SwingDesk() {
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [tab, setTab] = useState<"opps" | "active" | "watch" | "journal">("opps");
+  const [cls, setCls] = useState<"both" | "crypto" | "equity">("both");
   const [openId, setOpenId] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     try {
-      const r = await fetch("/api/swing?assets=6", { cache: "no-store" });
+      const r = await fetch("/api/swing?assets=6&class=both", { cache: "no-store" });
       if (!r.ok) throw new Error(`scan failed (${r.status})`);
       setData(await r.json());
       setErr(null);
@@ -128,7 +129,11 @@ export function SwingDesk() {
     } finally { setBusy(null); }
   };
 
-  const opps = data?.opportunities ?? [];
+  const allOpps = data?.opportunities ?? [];
+  const opps = useMemo(
+    () => (cls === "both" ? allOpps : allOpps.filter(o => o.assetClass === cls)),
+    [allOpps, cls]
+  );
   const live = useMemo(() => (data?.positions ?? []).filter(p => p.state === "ACTIVE" || p.state === "PARTIALLY_EXITED"), [data]);
   const closed = useMemo(() => (data?.positions ?? []).filter(p => p.state === "COMPLETED"), [data]);
   const watched = useMemo(() => opps.filter(o => data?.watchlist.includes(o.id)), [opps, data]);
@@ -173,6 +178,20 @@ export function SwingDesk() {
       </div>
 
       {err && <div className="mb-3 rounded border border-danger/40 bg-danger/10 px-3 py-2 text-xs text-danger">{err}</div>}
+
+      {/* ── asset class filter ───────────────────────────────────────── */}
+      <div className="mb-2 flex gap-1 text-[11px]">
+        {(["both", "crypto", "equity"] as const).map(k => {
+          const n = k === "both" ? allOpps.length : allOpps.filter(o => o.assetClass === k).length;
+          return (
+            <button key={k} onClick={() => setCls(k)}
+              className={`min-h-[36px] rounded border px-3 font-semibold capitalize transition ${
+                cls === k ? "border-cyan/40 bg-cyan/10 text-cyan" : "border-hairline bg-panel text-white/45"}`}>
+              {k} {n}
+            </button>
+          );
+        })}
+      </div>
 
       {/* ── tabs ──────────────────────────────────────────────────────── */}
       <div className="mb-4 flex gap-1 overflow-x-auto rounded-lg border border-hairline bg-panel p-1">
@@ -245,13 +264,19 @@ export function SwingDesk() {
       <div className="mt-4 text-[10px] leading-relaxed text-white/35">
         PAPER TRADING ONLY — no brokerage integration exists in this workflow.
         State persisted via <span className="font-mono">{data?.backend}</span>.
+        {data?.equities && (
+          data.equities.available
+            ? <span> Equities: {data.equities.symbols} symbols, {data.equities.sessions} sessions,
+                {" "}{data.equities.adjusted}, panel {data.equities.ageDays}d old.</span>
+            : <span className="ml-1 text-amber">Equities unavailable — {data.equities.reason}</span>
+        )}
         {data && !data.persistenceHealthy && (
           <span className="ml-1 font-semibold text-danger">
             PERSISTENCE BROKEN — serverless without KV; positions will not survive. Configure KV_REST_API_URL / KV_REST_API_TOKEN.
           </span>
         )}
         Scanned {data?.assetsScanned} assets{data?.failures.length ? `, ${data.failures.length} failed` : ""}.
-        {data && !data.equitiesAvailable && " Equities unavailable — no live candle path."}
+
       </div>
     </div>
   );
