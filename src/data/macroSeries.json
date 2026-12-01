@@ -1,20 +1,20 @@
 {
-  "generatedAt": 1795838232970,
+  "generatedAt": 1796122502143,
   "source": "FRED fredgraph.csv (keyless)",
   "series": {
     "vix": "VIXCLS",
     "vix3m": "VXVCLS"
   },
   "volTermStructure": {
-    "ratio": 0.9293036408624956,
-    "percentile": 2.953498114788437,
-    "state": "backwardation",
-    "historyLength": 4774,
-    "asOf": "2026-11-25",
-    "sentence": "Volatility is BACKWARDATED — near-dated fear is priced above three-month (0.93× three-month over spot, 3th percentile of 4774 sessions). That is the shape of stress happening now rather than anticipated later, and it is historically rare. It says nothing about direction; it says the market is paying up for immediate protection."
+    "ratio": 1.0004199916001681,
+    "percentile": 10.219895287958115,
+    "state": "flat",
+    "historyLength": 4775,
+    "asOf": "2026-11-27",
+    "sentence": "The volatility curve is nearly FLAT (1.00× three-month over spot, 10th percentile of 4775 sessions). The usual cushion between near-dated and three-month has compressed, which is the state that precedes inversion without being one."
   },
   "legs": {
-    "vix": 9326,
-    "vix3m": 4775
+    "vix": 9327,
+    "vix3m": 4776
   }
 }
