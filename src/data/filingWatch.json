@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796122653604,
+ "generatedAt": 1796232739149,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -72,7 +72,7 @@
    "cik": "0000796343",
    "registrant": "ADOBE INC.",
    "hits": [],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "AEM",
@@ -207,7 +207,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 840
+   "recentFilingsSeen": 841
   },
   {
    "symbol": "ASML",
@@ -380,13 +380,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 364
+   "recentFilingsSeen": 365
   },
   {
    "symbol": "BSX",
    "cik": "0000885725",
    "registrant": "BOSTON SCIENTIFIC CORP",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-01",
+     "accessionNumber": "0000885725-26-000079",
+     "primaryDocument": "bsx-20261201.htm",
+     "filer": "BOSTON SCIENTIFIC CORP",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-11-20",
@@ -428,7 +436,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "BTDR",
@@ -539,7 +547,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "CORZ",
@@ -667,6 +675,14 @@
    "registrant": "HORTON D R INC /DE/",
    "hits": [
     {
+     "form": "PRE 14A",
+     "filingDate": "2026-12-01",
+     "accessionNumber": "0000882184-26-000183",
+     "primaryDocument": "dhi-20261201.htm",
+     "filer": "HORTON D R INC /DE/",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
      "form": "8-K",
      "filingDate": "2026-10-29",
      "accessionNumber": "0000882184-26-000119",
@@ -683,7 +699,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1005
+   "recentFilingsSeen": 1006
   },
   {
    "symbol": "DHR",
@@ -810,7 +826,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "FDX",
@@ -850,7 +866,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "FITB",
@@ -898,7 +914,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 191
+   "recentFilingsSeen": 192
   },
   {
    "symbol": "FTI",
@@ -954,7 +970,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "GLXY",
@@ -1001,6 +1017,30 @@
    "cik": "0000886982",
    "registrant": "GOLDMAN SACHS GROUP INC",
    "hits": [
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-02",
+     "accessionNumber": "0000950103-26-018642",
+     "primaryDocument": "dp257989_424b3-spar4v6.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-02",
+     "accessionNumber": "0000950103-26-018641",
+     "primaryDocument": "dp257990_424b3-spar35v6.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-02",
+     "accessionNumber": "0001193125-26-484446",
+     "primaryDocument": "blackrock_addendum_novem.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "424B3",
      "filingDate": "2026-11-24",
@@ -1178,13 +1218,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16782
+   "recentFilingsSeen": 16607
   },
   {
    "symbol": "HAL",
    "cik": "0000045012",
    "registrant": "HALLIBURTON CO",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-02",
+     "accessionNumber": "0000045012-26-000077",
+     "primaryDocument": "hal-20261201.htm",
+     "filer": "HALLIBURTON CO",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-10-20",
@@ -1194,7 +1242,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "HBAN",
@@ -1218,7 +1266,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "HD",
@@ -1258,13 +1306,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1006
+   "recentFilingsSeen": 1007
   },
   {
    "symbol": "HUT",
    "cik": "0001964789",
    "registrant": "Hut 8 Corp.",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-01",
+     "accessionNumber": "0001104659-26-133026",
+     "primaryDocument": "tm2630922d1_8k.htm",
+     "filer": "Hut 8 Corp.",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-11-30",
@@ -1282,7 +1338,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 267
+   "recentFilingsSeen": 268
   },
   {
    "symbol": "IBIT",
@@ -1362,13 +1418,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 636
+   "recentFilingsSeen": 637
   },
   {
    "symbol": "IREN",
    "cik": "0001878848",
    "registrant": "IREN Ltd",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-01",
+     "accessionNumber": "0001140361-26-046374",
+     "primaryDocument": "ef20086906_8k.htm",
+     "filer": "IREN Ltd",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-11-05",
@@ -1378,7 +1442,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 328
+   "recentFilingsSeen": 329
   },
   {
    "symbol": "ISRG",
@@ -1673,7 +1737,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "MDT",
@@ -1713,7 +1777,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18970
+   "recentFilingsSeen": 18649
   },
   {
    "symbol": "MSFT",
@@ -1809,7 +1873,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "MSTR",
@@ -1984,7 +2048,7 @@
    "cik": "0000036270",
    "registrant": "M&T BANK CORP",
    "hits": [],
-   "recentFilingsSeen": 1010
+   "recentFilingsSeen": 1011
   },
   {
    "symbol": "MU",
@@ -2056,7 +2120,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "NOC",
@@ -2080,7 +2144,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "NOW",
@@ -2192,7 +2256,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "OKLO",
@@ -2208,7 +2272,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 522
+   "recentFilingsSeen": 530
   },
   {
    "symbol": "ORCL",
@@ -2288,7 +2352,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1004
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "PHM",
@@ -2320,7 +2384,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "PURR",
@@ -2408,7 +2472,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "REGN",
@@ -2424,7 +2488,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1008
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "RF",
@@ -2560,7 +2624,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "SLB",
@@ -2576,14 +2640,14 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "SNOW",
    "cik": "0001640147",
    "registrant": "Snowflake Inc.",
    "hits": [],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "SO",
@@ -2623,7 +2687,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "SPY",
@@ -2654,7 +2718,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1005
   },
   {
    "symbol": "TECK",
@@ -2692,7 +2756,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "TJX",
@@ -2716,7 +2780,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "TSM",
@@ -3091,7 +3155,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "VST",
@@ -3203,7 +3267,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1008
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "WPM",
@@ -3274,7 +3338,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 191
+   "recentFilingsSeen": 192
   }
  ],
  "unwatched": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796122499731,
+  "generatedAt": 1796232569267,
   "entries": [
     {
       "symbol": "CRM",
@@ -39,7 +39,7 @@
     }
   ],
   "sweep": {
-    "throughDate": "2026-12-28",
+    "throughDate": "2026-12-29",
     "universe": [
       "ABT",
       "ADBE",
