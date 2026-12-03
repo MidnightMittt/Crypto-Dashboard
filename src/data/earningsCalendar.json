@@ -1,14 +1,6 @@
 {
-  "generatedAt": 1796232569267,
+  "generatedAt": 1796333744201,
   "entries": [
-    {
-      "symbol": "CRM",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "SNOW",
-      "date": "2026-12-02"
-    },
     {
       "symbol": "LULU",
       "date": "2026-12-08"
@@ -39,7 +31,7 @@
     }
   ],
   "sweep": {
-    "throughDate": "2026-12-29",
+    "throughDate": "2026-12-30",
     "universe": [
       "ABT",
       "ADBE",
