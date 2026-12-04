@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796333898451,
+ "generatedAt": 1796382471936,
  "declaration": {
   "id": "asymmetry-excursion-screen",
   "declaredOn": "2026-09-14",
@@ -13295,7 +13295,7 @@
    "sessionIndex": 255,
    "symbol": "COST",
    "ratio": 1,
-   "outcome": 9.635,
+   "outcome": 9.634,
    "status": "resolved"
   },
   {
@@ -17471,7 +17471,7 @@
    "sessionIndex": 259,
    "symbol": "HD",
    "ratio": 0.61,
-   "outcome": 10.152,
+   "outcome": 10.151,
    "status": "resolved"
   },
   {
@@ -23927,7 +23927,7 @@
    "sessionIndex": 265,
    "symbol": "SOLZ",
    "ratio": 0.77,
-   "outcome": -3.128,
+   "outcome": -3.126,
    "status": "resolved"
   },
   {
@@ -26927,7 +26927,7 @@
    "sessionIndex": 268,
    "symbol": "SOLZ",
    "ratio": 0.75,
-   "outcome": -11.612,
+   "outcome": -11.611,
    "status": "resolved"
   },
   {
@@ -47071,7 +47071,7 @@
    "sessionIndex": 289,
    "symbol": "ABT",
    "ratio": 0.76,
-   "outcome": 0.785,
+   "outcome": 0.775,
    "status": "resolved"
   },
   {
@@ -47079,7 +47079,7 @@
    "sessionIndex": 289,
    "symbol": "ADBE",
    "ratio": 0.72,
-   "outcome": -0.895,
+   "outcome": -0.893,
    "status": "resolved"
   },
   {
@@ -47095,7 +47095,7 @@
    "sessionIndex": 289,
    "symbol": "AEP",
    "ratio": 1.17,
-   "outcome": 1.941,
+   "outcome": 1.945,
    "status": "resolved"
   },
   {
@@ -47127,7 +47127,7 @@
    "sessionIndex": 289,
    "symbol": "APLD",
    "ratio": 0.72,
-   "outcome": -9.233,
+   "outcome": -9.232,
    "status": "resolved"
   },
   {
@@ -47167,7 +47167,7 @@
    "sessionIndex": 289,
    "symbol": "BIIB",
    "ratio": 1.75,
-   "outcome": 19.844,
+   "outcome": 19.88,
    "status": "resolved"
   },
   {
@@ -47183,7 +47183,7 @@
    "sessionIndex": 289,
    "symbol": "BITX",
    "ratio": 0.73,
-   "outcome": -31.688,
+   "outcome": -31.689,
    "status": "resolved"
   },
   {
@@ -47407,16 +47407,16 @@
    "sessionIndex": 289,
    "symbol": "FTI",
    "ratio": 1.33,
-   "outcome": null,
-   "status": "excluded_interpolated"
+   "outcome": -6.808,
+   "status": "resolved"
   },
   {
    "session": "2026-11-18",
    "sessionIndex": 289,
    "symbol": "GD",
    "ratio": 0.93,
-   "outcome": null,
-   "status": "excluded_interpolated"
+   "outcome": 5.223,
+   "status": "resolved"
   },
   {
    "session": "2026-11-18",
@@ -47463,7 +47463,7 @@
    "sessionIndex": 289,
    "symbol": "HBAN",
    "ratio": 1.16,
-   "outcome": -3.514,
+   "outcome": -3.481,
    "status": "resolved"
   },
   {
@@ -47519,7 +47519,7 @@
    "sessionIndex": 289,
    "symbol": "IONQ",
    "ratio": 0.71,
-   "outcome": 36.137,
+   "outcome": 36.158,
    "status": "resolved"
   },
   {
@@ -47575,7 +47575,7 @@
    "sessionIndex": 289,
    "symbol": "LEN",
    "ratio": 0.78,
-   "outcome": -0.147,
+   "outcome": -0.145,
    "status": "resolved"
   },
   {
@@ -47655,7 +47655,7 @@
    "sessionIndex": 289,
    "symbol": "MSTR",
    "ratio": 0.74,
-   "outcome": -19.364,
+   "outcome": -19.376,
    "status": "resolved"
   },
   {
@@ -47679,7 +47679,7 @@
    "sessionIndex": 289,
    "symbol": "MTB",
    "ratio": 1.29,
-   "outcome": -1.503,
+   "outcome": -1.504,
    "status": "resolved"
   },
   {
@@ -47719,7 +47719,7 @@
    "sessionIndex": 289,
    "symbol": "NOW",
    "ratio": 0.69,
-   "outcome": -2.898,
+   "outcome": -2.936,
    "status": "resolved"
   },
   {
@@ -47775,7 +47775,7 @@
    "sessionIndex": 289,
    "symbol": "PANW",
    "ratio": 1.3,
-   "outcome": 38.736,
+   "outcome": 38.739,
    "status": "resolved"
   },
   {
@@ -47839,7 +47839,7 @@
    "sessionIndex": 289,
    "symbol": "RF",
    "ratio": 1.46,
-   "outcome": -4.019,
+   "outcome": -4.055,
    "status": "resolved"
   },
   {
@@ -48007,7 +48007,7 @@
    "sessionIndex": 289,
    "symbol": "UPS",
    "ratio": 1.56,
-   "outcome": 2.63,
+   "outcome": 2.648,
    "status": "resolved"
   },
   {
@@ -48031,7 +48031,7 @@
    "sessionIndex": 289,
    "symbol": "VST",
    "ratio": 0.76,
-   "outcome": 0.462,
+   "outcome": 0.486,
    "status": "resolved"
   },
   {
@@ -48063,7 +48063,7 @@
    "sessionIndex": 289,
    "symbol": "XXRP",
    "ratio": 0.56,
-   "outcome": -21.544,
+   "outcome": -21.618,
    "status": "resolved"
   },
   {
@@ -57405,6 +57405,22 @@
   {
    "session": "2026-12-03",
    "sessionIndex": 299,
+   "symbol": "FTI",
+   "ratio": 1.26,
+   "outcome": null,
+   "status": "pending"
+  },
+  {
+   "session": "2026-12-03",
+   "sessionIndex": 299,
+   "symbol": "GD",
+   "ratio": 0.9,
+   "outcome": null,
+   "status": "pending"
+  },
+  {
+   "session": "2026-12-03",
+   "sessionIndex": 299,
    "symbol": "GILD",
    "ratio": 1.73,
    "outcome": null,
@@ -58051,7 +58067,5 @@
    "status": "pending"
   }
  ],
- "excludedInterpolatedBySession": {
-  "2026-11-18": 2
- }
+ "excludedInterpolatedBySession": {}
 }

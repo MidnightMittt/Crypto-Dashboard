@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796333948653,
+ "generatedAt": 1796382512147,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -253,7 +253,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1009
   },
   {
    "symbol": "BIIB",
@@ -300,7 +300,7 @@
    "cik": "0002012383",
    "registrant": "BlackRock, Inc.",
    "hits": [],
-   "recentFilingsSeen": 1752
+   "recentFilingsSeen": 1748
   },
   {
    "symbol": "BMNR",
@@ -370,14 +370,6 @@
      "primaryDocument": "form8-k.htm",
      "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001493152-26-047517",
-     "primaryDocument": "form8-k.htm",
-     "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 366
@@ -436,7 +428,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "BTDR",
@@ -611,7 +603,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1019
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "CSX",
@@ -707,7 +699,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1007
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "DHR",
@@ -880,16 +872,7 @@
    "symbol": "FITB",
    "cik": "0000035527",
    "registrant": "FIFTH THIRD BANCORP",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0000035527-26-000229",
-     "primaryDocument": "fitb-20261019.htm",
-     "filer": "FIFTH THIRD BANCORP",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1000
   },
   {
@@ -922,7 +905,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 192
+   "recentFilingsSeen": 194
   },
   {
    "symbol": "FTI",
@@ -1226,13 +1209,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16692
+   "recentFilingsSeen": 16671
   },
   {
    "symbol": "HAL",
    "cik": "0000045012",
    "registrant": "HALLIBURTON CO",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-03",
+     "accessionNumber": "0000045012-26-000080",
+     "primaryDocument": "hal-20261202.htm",
+     "filer": "HALLIBURTON CO",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-12-02",
@@ -1250,7 +1241,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "HBAN",
@@ -1314,7 +1305,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1010
+   "recentFilingsSeen": 1013
   },
   {
    "symbol": "HUT",
@@ -1569,7 +1560,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "LHX",
@@ -1745,7 +1736,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "MDT",
@@ -1759,17 +1750,9 @@
      "primaryDocument": "mdt-20261124.htm",
      "filer": "Medtronic plc",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001628280-26-066291",
-     "primaryDocument": "mdt-20261015.htm",
-     "filer": "Medtronic plc",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "MS",
@@ -1785,7 +1768,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18632
+   "recentFilingsSeen": 18586
   },
   {
    "symbol": "MSFT",
@@ -2023,30 +2006,6 @@
      "primaryDocument": "mstr-20261020.htm",
      "filer": "Strategy Inc",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "DEFA14A",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001193125-26-425391",
-     "primaryDocument": "mstr-20261019.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "DEFA14A",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001193125-26-424693",
-     "primaryDocument": "mstr-20261019.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001193125-26-424688",
-     "primaryDocument": "mstr-20261019.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1002
@@ -2120,7 +2079,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "NEM",
@@ -2224,7 +2183,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1006
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "NVR",
@@ -2408,7 +2367,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "PURR",
@@ -2512,7 +2471,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "RF",
@@ -2688,7 +2647,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "SO",
@@ -3210,17 +3169,9 @@
      "primaryDocument": "form424b3.htm",
      "filer": "US BANCORP \\DE\\",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001918704-26-031767",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "VRTX",
@@ -3338,25 +3289,9 @@
      "primaryDocument": "d38470d424b5.htm",
      "filer": "Walmart Inc.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B5",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001193125-26-424989",
-     "primaryDocument": "d61801d424b5.htm",
-     "filer": "Walmart Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B5",
-     "filingDate": "2026-10-19",
-     "accessionNumber": "0001193125-26-424733",
-     "primaryDocument": "d38470d424b5.htm",
-     "filer": "Walmart Inc.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1006
   },
   {
    "symbol": "WPM",
@@ -3427,7 +3362,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 192
+   "recentFilingsSeen": 194
   }
  ],
  "unwatched": [
