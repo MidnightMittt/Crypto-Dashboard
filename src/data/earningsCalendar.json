@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796382352946,
+  "generatedAt": 1796442121683,
   "entries": [
     {
       "symbol": "LULU",
@@ -23,7 +23,7 @@
     },
     {
       "symbol": "LEN",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "symbol": "MU",
@@ -31,7 +31,7 @@
     }
   ],
   "sweep": {
-    "throughDate": "2026-12-31",
+    "throughDate": "2027-01-01",
     "universe": [
       "ABT",
       "ADBE",

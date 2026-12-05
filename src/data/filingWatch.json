@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796382512147,
+ "generatedAt": 1796442320767,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -221,7 +221,7 @@
    "cik": "0001973832",
    "registrant": "AngloGold Ashanti PLC",
    "hits": [],
-   "recentFilingsSeen": 223
+   "recentFilingsSeen": 224
   },
   {
    "symbol": "AVGO",
@@ -269,7 +269,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "BKR",
@@ -499,7 +499,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 792
+   "recentFilingsSeen": 799
   },
   {
    "symbol": "CME",
@@ -591,14 +591,6 @@
      "filingDate": "2026-12-02",
      "accessionNumber": "0001108524-26-000258",
      "primaryDocument": "crm-20261202.htm",
-     "filer": "Salesforce, Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001193125-26-425881",
-     "primaryDocument": "d516983d8k.htm",
      "filer": "Salesforce, Inc.",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -835,6 +827,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-04",
+     "accessionNumber": "0001104659-26-134827",
+     "primaryDocument": "tm2631206d1_8k.htm",
+     "filer": "FEDEX CORP",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-11-09",
      "accessionNumber": "0001104659-26-124508",
      "primaryDocument": "tm2629226d1_8k.htm",
@@ -866,7 +866,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "FITB",
@@ -945,7 +945,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "GILD",
@@ -1209,7 +1209,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16671
+   "recentFilingsSeen": 16694
   },
   {
    "symbol": "HAL",
@@ -1229,14 +1229,6 @@
      "filingDate": "2026-12-02",
      "accessionNumber": "0000045012-26-000077",
      "primaryDocument": "hal-20261201.htm",
-     "filer": "HALLIBURTON CO",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0000045012-26-000070",
-     "primaryDocument": "hal-20261020.htm",
      "filer": "HALLIBURTON CO",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1417,7 +1409,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 637
+   "recentFilingsSeen": 639
   },
   {
    "symbol": "IREN",
@@ -1453,14 +1445,6 @@
      "filingDate": "2026-11-02",
      "accessionNumber": "0001035267-26-000074",
      "primaryDocument": "isrg-20261029.htm",
-     "filer": "INTUITIVE SURGICAL INC",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001035267-26-000067",
-     "primaryDocument": "isrg-20261020.htm",
      "filer": "INTUITIVE SURGICAL INC",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1501,14 +1485,6 @@
      "filingDate": "2026-10-27",
      "accessionNumber": "0001193125-26-432928",
      "primaryDocument": "d24756d424b5.htm",
-     "filer": "KEYCORP /NEW/",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0000091576-26-000020",
-     "primaryDocument": "key-20261020.htm",
      "filer": "KEYCORP /NEW/",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1569,6 +1545,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-04",
+     "accessionNumber": "0000202058-26-000093",
+     "primaryDocument": "hrs-20261204.htm",
+     "filer": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-11-23",
      "accessionNumber": "0000202058-26-000091",
      "primaryDocument": "hrs-20261123.htm",
@@ -1616,7 +1600,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "LMT",
@@ -1736,7 +1720,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "MDT",
@@ -1768,7 +1752,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18586
+   "recentFilingsSeen": 18593
   },
   {
    "symbol": "MSFT",
@@ -1990,25 +1974,9 @@
      "primaryDocument": "mstr-20261026.htm",
      "filer": "Strategy Inc",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "DEFA14A",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001193125-26-426867",
-     "primaryDocument": "mstr-20261020.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "DEFA14A",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001193125-26-425732",
-     "primaryDocument": "mstr-20261020.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "MTB",
@@ -2056,6 +2024,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-04",
+     "accessionNumber": "0000753308-26-000092",
+     "primaryDocument": "nee-20261204.htm",
+     "filer": "NEXTERA ENERGY INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-02",
      "accessionNumber": "0000753308-26-000090",
      "primaryDocument": "nee-20261202.htm",
@@ -2079,7 +2055,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "NEM",
@@ -2095,7 +2071,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "NOC",
@@ -2107,14 +2083,6 @@
      "filingDate": "2026-11-30",
      "accessionNumber": "0001628280-26-076247",
      "primaryDocument": "noc-20261123.htm",
-     "filer": "NORTHROP GRUMMAN CORP /DE/",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001133421-26-000037",
-     "primaryDocument": "noc-20261020.htm",
      "filer": "NORTHROP GRUMMAN CORP /DE/",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -2183,7 +2151,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "NVR",
@@ -2255,7 +2223,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 533
+   "recentFilingsSeen": 534
   },
   {
    "symbol": "ORCL",
@@ -2415,7 +2383,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 121
+   "recentFilingsSeen": 123
   },
   {
    "symbol": "QCOM",
@@ -2519,22 +2487,13 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "RTX",
    "cik": "0000101829",
    "registrant": "RTX Corp",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0000101829-26-000030",
-     "primaryDocument": "rtx-20261020.htm",
-     "filer": "RTX Corp",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1000
   },
   {
@@ -2647,7 +2606,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "SO",
@@ -2732,7 +2691,7 @@
    "cik": "0000092230",
    "registrant": "TRUIST FINANCIAL CORP",
    "hits": [],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "TGT",
@@ -2756,7 +2715,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "TJX",
@@ -2768,14 +2727,6 @@
      "filingDate": "2026-11-18",
      "accessionNumber": "0000109198-26-000058",
      "primaryDocument": "tjx-20261118.htm",
-     "filer": "TJX COMPANIES INC /DE/",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0000109198-26-000054",
-     "primaryDocument": "tjx-20261015.htm",
      "filer": "TJX COMPANIES INC /DE/",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -3153,22 +3104,6 @@
      "primaryDocument": "d297037d424b3.htm",
      "filer": "US BANCORP \\DE\\",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001918704-26-032032",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0001918704-26-032030",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1001
@@ -3183,14 +3118,6 @@
      "filingDate": "2026-11-02",
      "accessionNumber": "0000875320-26-000287",
      "primaryDocument": "vrtx-20261102.htm",
-     "filer": "VERTEX PHARMACEUTICALS INC / MA",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-20",
-     "accessionNumber": "0000875320-26-000278",
-     "primaryDocument": "vrtx-20261020.htm",
      "filer": "VERTEX PHARMACEUTICALS INC / MA",
      "filer_basis": "registrant (self-filed species)"
     }
