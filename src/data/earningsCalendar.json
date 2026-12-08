@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796442121683,
+  "generatedAt": 1796715830156,
   "entries": [
     {
       "symbol": "LULU",
@@ -31,7 +31,7 @@
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-01",
+    "throughDate": "2027-01-04",
     "universe": [
       "ABT",
       "ADBE",
