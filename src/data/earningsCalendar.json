@@ -1,10 +1,6 @@
 {
-  "generatedAt": 1796715830156,
+  "generatedAt": 1796798832417,
   "entries": [
-    {
-      "symbol": "LULU",
-      "date": "2026-12-08"
-    },
     {
       "symbol": "AVGO",
       "date": "2026-12-09"
@@ -31,7 +27,7 @@
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-04",
+    "throughDate": "2027-01-05",
     "universe": [
       "ABT",
       "ADBE",

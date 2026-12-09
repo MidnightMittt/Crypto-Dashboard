@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796715991840,
+ "generatedAt": 1796798986148,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -49,7 +49,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "ADBE",
@@ -70,6 +70,14 @@
    "cik": "0000004904",
    "registrant": "AMERICAN ELECTRIC POWER CO INC",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-08",
+     "accessionNumber": "0000004904-26-000074",
+     "primaryDocument": "aep-20261208.htm",
+     "filer": "AMERICAN ELECTRIC POWER CO INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-10-28",
@@ -103,13 +111,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "AMD",
    "cik": "0000002488",
    "registrant": "ADVANCED MICRO DEVICES INC",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-08",
+     "accessionNumber": "0000002488-26-000223",
+     "primaryDocument": "amd-20261202.htm",
+     "filer": "ADVANCED MICRO DEVICES INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-11-20",
@@ -168,6 +184,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-08",
+     "accessionNumber": "0001493152-26-055870",
+     "primaryDocument": "form8-k.htm",
+     "filer": "Applied Digital Corp.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-07",
      "accessionNumber": "0001493152-26-055548",
      "primaryDocument": "form8-k.htm",
@@ -199,7 +223,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 842
+   "recentFilingsSeen": 843
   },
   {
    "symbol": "ASML",
@@ -245,7 +269,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1006
+   "recentFilingsSeen": 1008
   },
   {
    "symbol": "BIIB",
@@ -261,7 +285,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "BKR",
@@ -514,7 +538,7 @@
    "cik": "0001156375",
    "registrant": "CME GROUP INC.",
    "hits": [],
-   "recentFilingsSeen": 1008
+   "recentFilingsSeen": 1009
   },
   {
    "symbol": "COIN",
@@ -578,7 +602,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "CRM",
@@ -594,7 +618,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "CSX",
@@ -854,7 +878,16 @@
    "symbol": "FITB",
    "cik": "0000035527",
    "registrant": "FIFTH THIRD BANCORP",
-   "hits": [],
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-08",
+     "accessionNumber": "0000035527-26-000245",
+     "primaryDocument": "fitb-20261208.htm",
+     "filer": "FIFTH THIRD BANCORP",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
    "recentFilingsSeen": 1000
   },
   {
@@ -967,7 +1000,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 304
+   "recentFilingsSeen": 305
   },
   {
    "symbol": "GOLD",
@@ -1143,7 +1176,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16681
+   "recentFilingsSeen": 16692
   },
   {
    "symbol": "HAL",
@@ -1174,7 +1207,7 @@
    "cik": "0000049196",
    "registrant": "HUNTINGTON BANCSHARES INC /MD/",
    "hits": [],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "HD",
@@ -1278,7 +1311,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1005
+   "recentFilingsSeen": 1006
   },
   {
    "symbol": "INTC",
@@ -1524,7 +1557,7 @@
    "cik": "0000936468",
    "registrant": "LOCKHEED MARTIN CORP",
    "hits": [],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "LOW",
@@ -1578,8 +1611,17 @@
    "symbol": "LULU",
    "cik": "0001397187",
    "registrant": "lululemon athletica inc.",
-   "hits": [],
-   "recentFilingsSeen": 1001
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-08",
+     "accessionNumber": "0001397187-26-000149",
+     "primaryDocument": "lulu-20261202.htm",
+     "filer": "lululemon athletica inc.",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "MARA",
@@ -1651,7 +1693,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18523
+   "recentFilingsSeen": 18496
   },
   {
    "symbol": "MSFT",
@@ -1739,7 +1781,7 @@
      "filer_basis": "FILED BY header"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "MSTR",
@@ -1881,8 +1923,17 @@
    "symbol": "MTB",
    "cik": "0000036270",
    "registrant": "M&T BANK CORP",
-   "hits": [],
-   "recentFilingsSeen": 1011
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-08",
+     "accessionNumber": "0000036270-26-000062",
+     "primaryDocument": "mbt-20261208.htm",
+     "filer": "M&T BANK CORP",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
+   "recentFilingsSeen": 1013
   },
   {
    "symbol": "MU",
@@ -2106,7 +2157,7 @@
      "form": "424B5",
      "filingDate": "2026-11-04",
      "accessionNumber": "0001193125-26-445847",
-     "primaryDocument": "d181425d424b5.htm",
+     "primaryDocument": "d181425dexfilingfees.htm",
      "filer": "ORACLE CORP",
      "filer_basis": "registrant (self-filed species)"
     },
@@ -2127,7 +2178,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "PANW",
@@ -2286,7 +2337,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1006
   },
   {
    "symbol": "RF",
@@ -2435,7 +2486,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "SO",
@@ -2498,7 +2549,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1007
+   "recentFilingsSeen": 1009
   },
   {
    "symbol": "TECK",
