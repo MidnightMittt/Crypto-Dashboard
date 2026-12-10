@@ -1,20 +1,20 @@
 {
-  "generatedAt": 1796798834888,
+  "generatedAt": 1796898352399,
   "source": "FRED fredgraph.csv (keyless)",
   "series": {
     "vix": "VIXCLS",
     "vix3m": "VXVCLS"
   },
   "volTermStructure": {
-    "ratio": 1.0232158211521927,
-    "percentile": 15.28968834971763,
+    "ratio": 1.0453504351809437,
+    "percentile": 21.852781263069847,
     "state": "contango",
-    "historyLength": 4781,
-    "asOf": "2026-12-07",
-    "sentence": "Volatility is in CONTANGO — three-month is priced above spot (1.02× three-month over spot, 15th percentile of 4781 sessions), the normal state. Thin for this market, though: the curve is flatter than it usually is even while sloping the right way."
+    "historyLength": 4782,
+    "asOf": "2026-12-08",
+    "sentence": "Volatility is in CONTANGO — three-month is priced above spot (1.05× three-month over spot, 22th percentile of 4782 sessions), the normal state."
   },
   "legs": {
-    "vix": 9333,
-    "vix3m": 4782
+    "vix": 9334,
+    "vix3m": 4783
   }
 }

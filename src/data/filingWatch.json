@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796798986148,
+ "generatedAt": 1796898481822,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -55,7 +55,16 @@
    "symbol": "ADBE",
    "cik": "0000796343",
    "registrant": "ADOBE INC.",
-   "hits": [],
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0000796343-26-000177",
+     "primaryDocument": "adbe-20261209.htm",
+     "filer": "ADOBE INC.",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
    "recentFilingsSeen": 1000
   },
   {
@@ -246,6 +255,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0001730168-26-000089",
+     "primaryDocument": "avgo-20261209.htm",
+     "filer": "Broadcom Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-10-27",
      "accessionNumber": "0001193125-26-434271",
      "primaryDocument": "d148323d8k.htm",
@@ -253,7 +270,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 999
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "BA",
@@ -316,7 +333,7 @@
    "cik": "0002012383",
    "registrant": "BlackRock, Inc.",
    "hits": [],
-   "recentFilingsSeen": 1748
+   "recentFilingsSeen": 1749
   },
   {
    "symbol": "BMNR",
@@ -476,6 +493,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0001868275-26-000125",
+     "primaryDocument": "ceg-20261209.htm",
+     "filer": "Constellation Energy Corp",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-11-09",
      "accessionNumber": "0001868275-26-000116",
      "primaryDocument": "ceg-20261109.htm",
@@ -483,7 +508,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 410
+   "recentFilingsSeen": 411
   },
   {
    "symbol": "CFG",
@@ -538,7 +563,7 @@
    "cik": "0001156375",
    "registrant": "CME GROUP INC.",
    "hits": [],
-   "recentFilingsSeen": 1009
+   "recentFilingsSeen": 1010
   },
   {
    "symbol": "COIN",
@@ -586,13 +611,29 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 689
+   "recentFilingsSeen": 690
   },
   {
    "symbol": "COST",
    "cik": "0000909832",
    "registrant": "COSTCO WHOLESALE CORP /NEW",
    "hits": [
+    {
+     "form": "DEFA14A",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0000909832-26-000177",
+     "primaryDocument": "costdefproxy2026additional.htm",
+     "filer": "COSTCO WHOLESALE CORP /NEW",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "DEF 14A",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0000909832-26-000176",
+     "primaryDocument": "cost-20261209.htm",
+     "filer": "COSTCO WHOLESALE CORP /NEW",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-11-10",
@@ -602,7 +643,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "CRM",
@@ -618,7 +659,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "CSX",
@@ -641,6 +682,14 @@
    "cik": "0000715957",
    "registrant": "DOMINION ENERGY, INC",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0001193125-26-491306",
+     "primaryDocument": "d188810d8k.htm",
+     "filer": "DOMINION ENERGY, INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-11-20",
@@ -674,7 +723,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "DHI",
@@ -1176,7 +1225,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16692
+   "recentFilingsSeen": 16683
   },
   {
    "symbol": "HAL",
@@ -1311,7 +1360,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1006
+   "recentFilingsSeen": 1007
   },
   {
    "symbol": "INTC",
@@ -1566,6 +1615,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0000060667-26-000136",
+     "primaryDocument": "low-20261209.htm",
+     "filer": "LOWES COMPANIES INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-07",
      "accessionNumber": "0000060667-26-000134",
      "primaryDocument": "low-20261202.htm",
@@ -1589,7 +1646,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "LRCX",
@@ -1693,13 +1750,21 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18496
+   "recentFilingsSeen": 18437
   },
   {
    "symbol": "MSFT",
    "cik": "0000789019",
    "registrant": "MICROSOFT CORP",
    "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0001193125-26-492053",
+     "primaryDocument": "d189247d8k.htm",
+     "filer": "MICROSOFT CORP",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "PX14A6G",
      "filingDate": "2026-12-07",
@@ -2052,6 +2117,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-09",
+     "accessionNumber": "0001045810-26-000100",
+     "primaryDocument": "nvda-20261207.htm",
+     "filer": "NVIDIA CORP",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-11-23",
      "accessionNumber": "0001045810-26-000090",
      "primaryDocument": "nvda-20261122.htm",
@@ -2130,7 +2203,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 536
+   "recentFilingsSeen": 538
   },
   {
    "symbol": "ORCL",
@@ -2486,7 +2559,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "SO",
@@ -2518,7 +2591,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "SPY",
@@ -2921,7 +2994,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "VRTX",
