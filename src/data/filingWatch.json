@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796989287303,
+ "generatedAt": 1797076793193,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -112,7 +112,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1005
   },
   {
    "symbol": "AMD",
@@ -144,7 +144,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "AMGN",
@@ -164,14 +164,6 @@
      "filingDate": "2026-11-03",
      "accessionNumber": "0000318154-26-000153",
      "primaryDocument": "amgn-20261103.htm",
-     "filer": "AMGEN INC",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0000318154-26-000144",
-     "primaryDocument": "amgn-20261026.htm",
      "filer": "AMGEN INC",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -224,7 +216,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 843
+   "recentFilingsSeen": 845
   },
   {
    "symbol": "ASML",
@@ -252,14 +244,6 @@
      "primaryDocument": "avgo-20261209.htm",
      "filer": "Broadcom Inc.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001193125-26-434271",
-     "primaryDocument": "d148323d8k.htm",
-     "filer": "Broadcom Inc.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -268,16 +252,7 @@
    "symbol": "BA",
    "cik": "0000012927",
    "registrant": "BOEING CO",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001628280-26-067411",
-     "primaryDocument": "ba-20261027.htm",
-     "filer": "BOEING CO",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1008
   },
   {
@@ -306,14 +281,6 @@
      "filingDate": "2026-11-20",
      "accessionNumber": "0001701605-26-000038",
      "primaryDocument": "bkr-20261120.htm",
-     "filer": "Baker Hughes Co",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001701605-26-000033",
-     "primaryDocument": "bkr-20261027.htm",
      "filer": "Baker Hughes Co",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -492,7 +459,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 411
+   "recentFilingsSeen": 412
   },
   {
    "symbol": "CFG",
@@ -723,6 +690,14 @@
    "registrant": "HORTON D R INC /DE/",
    "hits": [
     {
+     "form": "DEF 14A",
+     "filingDate": "2026-12-11",
+     "accessionNumber": "0000882184-26-000195",
+     "primaryDocument": "dhi-20261211.htm",
+     "filer": "HORTON D R INC /DE/",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
      "form": "PRE 14A",
      "filingDate": "2026-12-01",
      "accessionNumber": "0000882184-26-000183",
@@ -739,7 +714,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "DHR",
@@ -845,14 +820,6 @@
      "filingDate": "2026-11-04",
      "accessionNumber": "0000831259-26-000048",
      "primaryDocument": "fcx-20261104.htm",
-     "filer": "FREEPORT-MCMORAN INC",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0000831259-26-000045",
-     "primaryDocument": "fcx-20261027.htm",
      "filer": "FREEPORT-MCMORAN INC",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -993,7 +960,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "GILD",
@@ -1009,22 +976,13 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "GLXY",
    "cik": "0001859392",
    "registrant": "Galaxy Digital Inc.",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001859392-26-000108",
-     "primaryDocument": "glxy-20261027.htm",
-     "filer": "Galaxy Digital Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 305
   },
   {
@@ -1254,17 +1212,8 @@
    "symbol": "HOOD",
    "cik": "0001783879",
    "registrant": "Robinhood Markets, Inc.",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001783879-26-000164",
-     "primaryDocument": "hood-20261027.htm",
-     "filer": "Robinhood Markets, Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
-   "recentFilingsSeen": 1003
+   "hits": [],
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "HUT",
@@ -1328,7 +1277,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1008
+   "recentFilingsSeen": 1009
   },
   {
    "symbol": "INTC",
@@ -1376,7 +1325,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 640
+   "recentFilingsSeen": 641
   },
   {
    "symbol": "IREN",
@@ -1452,14 +1401,6 @@
      "filingDate": "2026-10-28",
      "accessionNumber": "0001193125-26-436340",
      "primaryDocument": "d24756dexfilingfees.htm",
-     "filer": "KEYCORP /NEW/",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B5",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001193125-26-432928",
-     "primaryDocument": "d24756d424b5.htm",
      "filer": "KEYCORP /NEW/",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1546,7 +1487,7 @@
      "form": "424B5",
      "filingDate": "2026-11-04",
      "accessionNumber": "0001104659-26-122699",
-     "primaryDocument": "tm2628504-2_424b5.htm",
+     "primaryDocument": "tm2628504d2_ex-filingfees.htm",
      "filer": "L3HARRIS TECHNOLOGIES, INC. /DE/",
      "filer_basis": "registrant (self-filed species)"
     },
@@ -1567,7 +1508,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "LMT",
@@ -1718,7 +1659,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18405
+   "recentFilingsSeen": 18366
   },
   {
    "symbol": "MSFT",
@@ -1796,17 +1737,9 @@
      "primaryDocument": "msft-20261028.htm",
      "filer": "MICROSOFT CORP",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "PX14A6G",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001214659-26-013276",
-     "primaryDocument": "y1027263px14a6g.htm",
-     "filer": "TRILLIUM ASSET MANAGEMENT, LLC",
-     "filer_basis": "FILED BY header"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "MSTR",
@@ -2092,7 +2025,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "NVR",
@@ -2147,7 +2080,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 538
+   "recentFilingsSeen": 539
   },
   {
    "symbol": "ORCL",
@@ -2217,25 +2150,9 @@
      "primaryDocument": "panw-20261117.htm",
      "filer": "Palo Alto Networks Inc",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "DEFA14A",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001308179-26-000433",
-     "primaryDocument": "a2026paloaltonetworksnotic.htm",
-     "filer": "Palo Alto Networks Inc",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "DEF 14A",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001308179-26-000432",
-     "primaryDocument": "panw-20261027.htm",
-     "filer": "Palo Alto Networks Inc",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "PHM",
@@ -2511,7 +2428,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "SO",
@@ -2666,7 +2583,7 @@
    "cik": "0000100885",
    "registrant": "UNION PACIFIC CORP",
    "hits": [],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "UPS",
@@ -2678,14 +2595,6 @@
      "filingDate": "2026-11-05",
      "accessionNumber": "0001628280-26-070386",
      "primaryDocument": "ups-20261104.htm",
-     "filer": "UNITED PARCEL SERVICE INC",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-10-27",
-     "accessionNumber": "0001628280-26-067381",
-     "primaryDocument": "ups-20261027.htm",
      "filer": "UNITED PARCEL SERVICE INC",
      "filer_basis": "registrant (self-filed species)"
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796989160142,
+  "generatedAt": 1797076658810,
   "entries": [
     {
       "symbol": "ORCL",
@@ -19,7 +19,7 @@
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-07",
+    "throughDate": "2027-01-08",
     "universe": [
       "ABT",
       "ADBE",

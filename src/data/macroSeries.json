@@ -1,20 +1,20 @@
 {
-  "generatedAt": 1796989162179,
+  "generatedAt": 1797076662383,
   "source": "FRED fredgraph.csv (keyless)",
   "series": {
     "vix": "VIXCLS",
     "vix3m": "VXVCLS"
   },
   "volTermStructure": {
-    "ratio": 1.065123010130246,
-    "percentile": 28.601296257578923,
-    "state": "contango",
-    "historyLength": 4783,
-    "asOf": "2026-12-09",
-    "sentence": "Volatility is in CONTANGO — three-month is priced above spot (1.07× three-month over spot, 29th percentile of 4783 sessions), the normal state."
+    "ratio": 0.9847502859321386,
+    "percentile": 7.3787625418060205,
+    "state": "flat",
+    "historyLength": 4784,
+    "asOf": "2026-12-10",
+    "sentence": "The volatility curve is nearly FLAT (0.98× three-month over spot, 7th percentile of 4784 sessions). The usual cushion between near-dated and three-month has compressed, which is the state that precedes inversion without being one."
   },
   "legs": {
-    "vix": 9335,
-    "vix3m": 4784
+    "vix": 9336,
+    "vix3m": 4785
   }
 }
