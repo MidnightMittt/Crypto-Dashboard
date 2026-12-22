@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": 1797557727243,
+ "generatedAt": 1797910018457,
  "pool": "0xEd50bDeeA8aDC232f159486192a4157281D722ff",
  "rpc": "https://rpc.mainnet.chain.robinhood.com",
  "feeTier": 0.003,
@@ -9,7 +9,7 @@
   77640,
   87000
  ],
- "lastScannedBlock": 138032147,
+ "lastScannedBlock": 139760147,
  "windows": [
   {
    "fromBlock": 61593329,
@@ -42680,6 +42680,966 @@
    "wethVolume": 6.5444,
    "feePerUnitL": 9.333418243378159e-8,
    "lastTick": 92426
+  },
+  {
+   "fromBlock": 138032148,
+   "toBlock": 138050147,
+   "fromTs": "2026-12-14T17:40:32.000Z",
+   "toTs": "2026-12-14T18:11:27.000Z",
+   "swaps": 66,
+   "wethVolume": 7.733,
+   "feePerUnitL": 1.5965072712124133e-7,
+   "lastTick": 92298
+  },
+  {
+   "fromBlock": 138050148,
+   "toBlock": 138068147,
+   "fromTs": "2026-12-14T18:11:27.000Z",
+   "toTs": "2026-12-14T18:42:56.000Z",
+   "swaps": 49,
+   "wethVolume": 6.9097,
+   "feePerUnitL": 1.6911100651857118e-7,
+   "lastTick": 92395
+  },
+  {
+   "fromBlock": 138068148,
+   "toBlock": 138086147,
+   "fromTs": "2026-12-14T18:42:56.000Z",
+   "toTs": "2026-12-14T19:14:28.000Z",
+   "swaps": 33,
+   "wethVolume": 3.357,
+   "feePerUnitL": 6.610072454205832e-8,
+   "lastTick": 92450
+  },
+  {
+   "fromBlock": 138086148,
+   "toBlock": 138104147,
+   "fromTs": "2026-12-14T19:14:28.000Z",
+   "toTs": "2026-12-14T19:45:38.000Z",
+   "swaps": 49,
+   "wethVolume": 8.5706,
+   "feePerUnitL": 1.2675721995148278e-7,
+   "lastTick": 92349
+  },
+  {
+   "fromBlock": 138104148,
+   "toBlock": 138122147,
+   "fromTs": "2026-12-14T19:45:38.000Z",
+   "toTs": "2026-12-14T20:16:56.000Z",
+   "swaps": 57,
+   "wethVolume": 8.0986,
+   "feePerUnitL": 9.474230818053208e-8,
+   "lastTick": 92289
+  },
+  {
+   "fromBlock": 138122148,
+   "toBlock": 138140147,
+   "fromTs": "2026-12-14T20:16:56.000Z",
+   "toTs": "2026-12-14T20:48:12.000Z",
+   "swaps": 32,
+   "wethVolume": 3.4761,
+   "feePerUnitL": 6.09083323632475e-8,
+   "lastTick": 92247
+  },
+  {
+   "fromBlock": 138140148,
+   "toBlock": 138158147,
+   "fromTs": "2026-12-14T20:48:12.000Z",
+   "toTs": "2026-12-14T21:19:01.000Z",
+   "swaps": 85,
+   "wethVolume": 16.2339,
+   "feePerUnitL": 1.2213238866654476e-7,
+   "lastTick": 92253
+  },
+  {
+   "fromBlock": 138158148,
+   "toBlock": 138176147,
+   "fromTs": "2026-12-14T21:19:01.000Z",
+   "toTs": "2026-12-14T21:51:12.000Z",
+   "swaps": 61,
+   "wethVolume": 9.8232,
+   "feePerUnitL": 1.0465183738387032e-7,
+   "lastTick": 92311
+  },
+  {
+   "fromBlock": 138176148,
+   "toBlock": 138194147,
+   "fromTs": "2026-12-14T21:51:12.000Z",
+   "toTs": "2026-12-14T22:22:18.000Z",
+   "swaps": 11,
+   "wethVolume": 1.0738,
+   "feePerUnitL": 4.308812499260815e-8,
+   "lastTick": 92345
+  },
+  {
+   "fromBlock": 138194148,
+   "toBlock": 138212147,
+   "fromTs": "2026-12-14T22:22:18.000Z",
+   "toTs": "2026-12-14T22:53:20.000Z",
+   "swaps": 275,
+   "wethVolume": 58.6452,
+   "feePerUnitL": 6.84249708993816e-7,
+   "lastTick": 92286
+  },
+  {
+   "fromBlock": 138212148,
+   "toBlock": 138230147,
+   "fromTs": "2026-12-14T22:53:21.000Z",
+   "toTs": "2026-12-14T23:24:19.000Z",
+   "swaps": 175,
+   "wethVolume": 28.2647,
+   "feePerUnitL": 0.0000011184545780230666,
+   "lastTick": 92413
+  },
+  {
+   "fromBlock": 138230148,
+   "toBlock": 138248147,
+   "fromTs": "2026-12-14T23:24:19.000Z",
+   "toTs": "2026-12-14T23:56:10.000Z",
+   "swaps": 44,
+   "wethVolume": 3.125,
+   "feePerUnitL": 1.5482553580876672e-7,
+   "lastTick": 92438
+  },
+  {
+   "fromBlock": 138248148,
+   "toBlock": 138266147,
+   "fromTs": "2026-12-14T23:56:10.000Z",
+   "toTs": "2026-12-15T00:27:40.000Z",
+   "swaps": 52,
+   "wethVolume": 3.7897,
+   "feePerUnitL": 1.8690626265117777e-7,
+   "lastTick": 92471
+  },
+  {
+   "fromBlock": 138266148,
+   "toBlock": 138284147,
+   "fromTs": "2026-12-15T00:27:40.000Z",
+   "toTs": "2026-12-15T00:58:39.000Z",
+   "swaps": 34,
+   "wethVolume": 2.9923,
+   "feePerUnitL": 1.4637091566376685e-7,
+   "lastTick": 92514
+  },
+  {
+   "fromBlock": 138284148,
+   "toBlock": 138302147,
+   "fromTs": "2026-12-15T00:58:39.000Z",
+   "toTs": "2026-12-15T01:29:59.000Z",
+   "swaps": 36,
+   "wethVolume": 2.5066,
+   "feePerUnitL": 1.2309360827335327e-7,
+   "lastTick": 92480
+  },
+  {
+   "fromBlock": 138302148,
+   "toBlock": 138320147,
+   "fromTs": "2026-12-15T01:29:59.000Z",
+   "toTs": "2026-12-15T02:01:56.000Z",
+   "swaps": 49,
+   "wethVolume": 4.54,
+   "feePerUnitL": 2.2288118244790615e-7,
+   "lastTick": 92599
+  },
+  {
+   "fromBlock": 138320148,
+   "toBlock": 138338147,
+   "fromTs": "2026-12-15T02:01:56.000Z",
+   "toTs": "2026-12-15T02:34:03.000Z",
+   "swaps": 36,
+   "wethVolume": 2.8412,
+   "feePerUnitL": 1.4028463108975762e-7,
+   "lastTick": 92554
+  },
+  {
+   "fromBlock": 138338148,
+   "toBlock": 138356147,
+   "fromTs": "2026-12-15T02:34:03.000Z",
+   "toTs": "2026-12-15T03:06:44.000Z",
+   "swaps": 45,
+   "wethVolume": 3.3197,
+   "feePerUnitL": 1.6261729395882058e-7,
+   "lastTick": 92471
+  },
+  {
+   "fromBlock": 138356148,
+   "toBlock": 138374147,
+   "fromTs": "2026-12-15T03:06:45.000Z",
+   "toTs": "2026-12-15T03:39:29.000Z",
+   "swaps": 39,
+   "wethVolume": 3.0066,
+   "feePerUnitL": 1.4713386628223296e-7,
+   "lastTick": 92467
+  },
+  {
+   "fromBlock": 138374148,
+   "toBlock": 138392147,
+   "fromTs": "2026-12-15T03:39:29.000Z",
+   "toTs": "2026-12-15T04:11:47.000Z",
+   "swaps": 40,
+   "wethVolume": 3.3567,
+   "feePerUnitL": 1.6467784641822242e-7,
+   "lastTick": 92549
+  },
+  {
+   "fromBlock": 138392148,
+   "toBlock": 138410147,
+   "fromTs": "2026-12-15T04:11:48.000Z",
+   "toTs": "2026-12-15T04:43:43.000Z",
+   "swaps": 42,
+   "wethVolume": 2.504,
+   "feePerUnitL": 1.2350034768033229e-7,
+   "lastTick": 92575
+  },
+  {
+   "fromBlock": 138410148,
+   "toBlock": 138428147,
+   "fromTs": "2026-12-15T04:43:43.000Z",
+   "toTs": "2026-12-15T05:16:18.000Z",
+   "swaps": 47,
+   "wethVolume": 3.4984,
+   "feePerUnitL": 1.7161026381387723e-7,
+   "lastTick": 92504
+  },
+  {
+   "fromBlock": 138428148,
+   "toBlock": 138446147,
+   "fromTs": "2026-12-15T05:16:18.000Z",
+   "toTs": "2026-12-15T05:49:03.000Z",
+   "swaps": 55,
+   "wethVolume": 6.7557,
+   "feePerUnitL": 3.33165795564452e-7,
+   "lastTick": 92616
+  },
+  {
+   "fromBlock": 138446148,
+   "toBlock": 138464147,
+   "fromTs": "2026-12-15T05:49:03.000Z",
+   "toTs": "2026-12-15T06:22:25.000Z",
+   "swaps": 51,
+   "wethVolume": 5.6477,
+   "feePerUnitL": 2.827136014560013e-7,
+   "lastTick": 92765
+  },
+  {
+   "fromBlock": 138464148,
+   "toBlock": 138482147,
+   "fromTs": "2026-12-15T06:22:25.000Z",
+   "toTs": "2026-12-15T06:55:39.000Z",
+   "swaps": 86,
+   "wethVolume": 6.7113,
+   "feePerUnitL": 3.3414711318882463e-7,
+   "lastTick": 92552
+  },
+  {
+   "fromBlock": 138482148,
+   "toBlock": 138500147,
+   "fromTs": "2026-12-15T06:55:40.000Z",
+   "toTs": "2026-12-15T07:28:32.000Z",
+   "swaps": 101,
+   "wethVolume": 6.4933,
+   "feePerUnitL": 3.171247739785961e-7,
+   "lastTick": 92515
+  },
+  {
+   "fromBlock": 138500148,
+   "toBlock": 138518147,
+   "fromTs": "2026-12-15T07:28:32.000Z",
+   "toTs": "2026-12-15T08:01:34.000Z",
+   "swaps": 37,
+   "wethVolume": 3.0036,
+   "feePerUnitL": 1.4857701582434204e-7,
+   "lastTick": 92615
+  },
+  {
+   "fromBlock": 138518148,
+   "toBlock": 138536147,
+   "fromTs": "2026-12-15T08:01:34.000Z",
+   "toTs": "2026-12-15T08:33:50.000Z",
+   "swaps": 63,
+   "wethVolume": 10.1029,
+   "feePerUnitL": 1.4989064188389693e-7,
+   "lastTick": 92590
+  },
+  {
+   "fromBlock": 138536148,
+   "toBlock": 138554147,
+   "fromTs": "2026-12-15T08:33:50.000Z",
+   "toTs": "2026-12-15T09:05:40.000Z",
+   "swaps": 72,
+   "wethVolume": 12.8012,
+   "feePerUnitL": 2.7818278426988646e-7,
+   "lastTick": 92377
+  },
+  {
+   "fromBlock": 138554148,
+   "toBlock": 138572147,
+   "fromTs": "2026-12-15T09:05:40.000Z",
+   "toTs": "2026-12-15T09:38:06.000Z",
+   "swaps": 209,
+   "wethVolume": 50.8194,
+   "feePerUnitL": 8.701003080928354e-7,
+   "lastTick": 92273
+  },
+  {
+   "fromBlock": 138572148,
+   "toBlock": 138590147,
+   "fromTs": "2026-12-15T09:38:06.000Z",
+   "toTs": "2026-12-15T10:10:17.000Z",
+   "swaps": 68,
+   "wethVolume": 12.781,
+   "feePerUnitL": 2.6002694324993624e-7,
+   "lastTick": 92245
+  },
+  {
+   "fromBlock": 138590148,
+   "toBlock": 138608147,
+   "fromTs": "2026-12-15T10:10:17.000Z",
+   "toTs": "2026-12-15T10:41:50.000Z",
+   "swaps": 58,
+   "wethVolume": 8.9861,
+   "feePerUnitL": 1.7374961071139096e-7,
+   "lastTick": 92380
+  },
+  {
+   "fromBlock": 138608148,
+   "toBlock": 138626147,
+   "fromTs": "2026-12-15T10:41:50.000Z",
+   "toTs": "2026-12-15T11:13:27.000Z",
+   "swaps": 41,
+   "wethVolume": 6.1013,
+   "feePerUnitL": 9.14635927741489e-8,
+   "lastTick": 92310
+  },
+  {
+   "fromBlock": 138626148,
+   "toBlock": 138644147,
+   "fromTs": "2026-12-15T11:13:27.000Z",
+   "toTs": "2026-12-15T11:44:35.000Z",
+   "swaps": 163,
+   "wethVolume": 38.7516,
+   "feePerUnitL": 4.821139684805304e-7,
+   "lastTick": 92177
+  },
+  {
+   "fromBlock": 138644148,
+   "toBlock": 138662147,
+   "fromTs": "2026-12-15T11:44:36.000Z",
+   "toTs": "2026-12-15T12:15:57.000Z",
+   "swaps": 174,
+   "wethVolume": 37.1493,
+   "feePerUnitL": 4.656852970798756e-7,
+   "lastTick": 92170
+  },
+  {
+   "fromBlock": 138662148,
+   "toBlock": 138680147,
+   "fromTs": "2026-12-15T12:15:58.000Z",
+   "toTs": "2026-12-15T12:47:14.000Z",
+   "swaps": 143,
+   "wethVolume": 18.5576,
+   "feePerUnitL": 5.33151289081879e-7,
+   "lastTick": 92096
+  },
+  {
+   "fromBlock": 138680148,
+   "toBlock": 138698147,
+   "fromTs": "2026-12-15T12:47:14.000Z",
+   "toTs": "2026-12-15T13:18:23.000Z",
+   "swaps": 167,
+   "wethVolume": 20.5675,
+   "feePerUnitL": 7.075239060884599e-7,
+   "lastTick": 91987
+  },
+  {
+   "fromBlock": 138698148,
+   "toBlock": 138716147,
+   "fromTs": "2026-12-15T13:18:23.000Z",
+   "toTs": "2026-12-15T13:49:14.000Z",
+   "swaps": 152,
+   "wethVolume": 20.0489,
+   "feePerUnitL": 0.00000101158668771638,
+   "lastTick": 91593
+  },
+  {
+   "fromBlock": 138716148,
+   "toBlock": 138734147,
+   "fromTs": "2026-12-15T13:49:14.000Z",
+   "toTs": "2026-12-15T14:20:06.000Z",
+   "swaps": 310,
+   "wethVolume": 26.007,
+   "feePerUnitL": 0.0000014806844402306741,
+   "lastTick": 91509
+  },
+  {
+   "fromBlock": 138734148,
+   "toBlock": 138752147,
+   "fromTs": "2026-12-15T14:20:06.000Z",
+   "toTs": "2026-12-15T14:50:21.000Z",
+   "swaps": 268,
+   "wethVolume": 22.1955,
+   "feePerUnitL": 9.531933311294373e-7,
+   "lastTick": 91968
+  },
+  {
+   "fromBlock": 138752148,
+   "toBlock": 138770147,
+   "fromTs": "2026-12-15T14:50:21.000Z",
+   "toTs": "2026-12-15T15:20:28.000Z",
+   "swaps": 239,
+   "wethVolume": 23.7244,
+   "feePerUnitL": 5.88854959934204e-7,
+   "lastTick": 91889
+  },
+  {
+   "fromBlock": 138770148,
+   "toBlock": 138788147,
+   "fromTs": "2026-12-15T15:20:28.000Z",
+   "toTs": "2026-12-15T15:50:42.000Z",
+   "swaps": 155,
+   "wethVolume": 14.0131,
+   "feePerUnitL": 4.3817676310900137e-7,
+   "lastTick": 91780
+  },
+  {
+   "fromBlock": 138788148,
+   "toBlock": 138806147,
+   "fromTs": "2026-12-15T15:50:42.000Z",
+   "toTs": "2026-12-15T16:21:06.000Z",
+   "swaps": 100,
+   "wethVolume": 13.0107,
+   "feePerUnitL": 3.4613278817904984e-7,
+   "lastTick": 92000
+  },
+  {
+   "fromBlock": 138806148,
+   "toBlock": 138824147,
+   "fromTs": "2026-12-15T16:21:06.000Z",
+   "toTs": "2026-12-15T16:51:43.000Z",
+   "swaps": 79,
+   "wethVolume": 9.4741,
+   "feePerUnitL": 2.6941785273408923e-7,
+   "lastTick": 92069
+  },
+  {
+   "fromBlock": 138824148,
+   "toBlock": 138842147,
+   "fromTs": "2026-12-15T16:51:43.000Z",
+   "toTs": "2026-12-15T17:22:18.000Z",
+   "swaps": 57,
+   "wethVolume": 9.5502,
+   "feePerUnitL": 1.662971773929129e-7,
+   "lastTick": 92123
+  },
+  {
+   "fromBlock": 138842148,
+   "toBlock": 138860147,
+   "fromTs": "2026-12-15T17:22:18.000Z",
+   "toTs": "2026-12-15T17:52:53.000Z",
+   "swaps": 37,
+   "wethVolume": 7.2099,
+   "feePerUnitL": 8.709957909378146e-8,
+   "lastTick": 92090
+  },
+  {
+   "fromBlock": 138860148,
+   "toBlock": 138878147,
+   "fromTs": "2026-12-15T17:52:54.000Z",
+   "toTs": "2026-12-15T18:23:24.000Z",
+   "swaps": 98,
+   "wethVolume": 14.3183,
+   "feePerUnitL": 1.725639978477241e-7,
+   "lastTick": 92149
+  },
+  {
+   "fromBlock": 138878148,
+   "toBlock": 138896147,
+   "fromTs": "2026-12-15T18:23:24.000Z",
+   "toTs": "2026-12-15T18:54:09.000Z",
+   "swaps": 14,
+   "wethVolume": 1.7666,
+   "feePerUnitL": 4.9473234244989825e-8,
+   "lastTick": 92188
+  },
+  {
+   "fromBlock": 138896148,
+   "toBlock": 138914147,
+   "fromTs": "2026-12-15T18:54:09.000Z",
+   "toTs": "2026-12-15T19:25:03.000Z",
+   "swaps": 144,
+   "wethVolume": 22.89,
+   "feePerUnitL": 3.077931815534461e-7,
+   "lastTick": 92027
+  },
+  {
+   "fromBlock": 138914148,
+   "toBlock": 138932147,
+   "fromTs": "2026-12-15T19:25:04.000Z",
+   "toTs": "2026-12-15T19:55:52.000Z",
+   "swaps": 86,
+   "wethVolume": 15.7087,
+   "feePerUnitL": 2.679261833680065e-7,
+   "lastTick": 92240
+  },
+  {
+   "fromBlock": 138932148,
+   "toBlock": 138950147,
+   "fromTs": "2026-12-15T19:55:52.000Z",
+   "toTs": "2026-12-15T20:26:36.000Z",
+   "swaps": 34,
+   "wethVolume": 2.8461,
+   "feePerUnitL": 1.371293510351959e-7,
+   "lastTick": 92294
+  },
+  {
+   "fromBlock": 138950148,
+   "toBlock": 138968147,
+   "fromTs": "2026-12-15T20:26:37.000Z",
+   "toTs": "2026-12-15T20:57:29.000Z",
+   "swaps": 29,
+   "wethVolume": 2.0433,
+   "feePerUnitL": 8.905248195624378e-8,
+   "lastTick": 92223
+  },
+  {
+   "fromBlock": 138968148,
+   "toBlock": 138986147,
+   "fromTs": "2026-12-15T20:57:29.000Z",
+   "toTs": "2026-12-15T21:29:01.000Z",
+   "swaps": 32,
+   "wethVolume": 6.4293,
+   "feePerUnitL": 8.698307496264221e-8,
+   "lastTick": 92192
+  },
+  {
+   "fromBlock": 138986148,
+   "toBlock": 139004147,
+   "fromTs": "2026-12-15T21:29:01.000Z",
+   "toTs": "2026-12-15T22:00:54.000Z",
+   "swaps": 51,
+   "wethVolume": 7.3866,
+   "feePerUnitL": 6.630930184216135e-8,
+   "lastTick": 92139
+  },
+  {
+   "fromBlock": 139004148,
+   "toBlock": 139022147,
+   "fromTs": "2026-12-15T22:00:54.000Z",
+   "toTs": "2026-12-15T22:32:59.000Z",
+   "swaps": 22,
+   "wethVolume": 4.9188,
+   "feePerUnitL": 4.524145703249789e-8,
+   "lastTick": 92103
+  },
+  {
+   "fromBlock": 139022148,
+   "toBlock": 139040147,
+   "fromTs": "2026-12-15T22:32:59.000Z",
+   "toTs": "2026-12-15T23:04:33.000Z",
+   "swaps": 98,
+   "wethVolume": 14.2531,
+   "feePerUnitL": 1.2827964188589604e-7,
+   "lastTick": 92164
+  },
+  {
+   "fromBlock": 139040148,
+   "toBlock": 139058147,
+   "fromTs": "2026-12-15T23:04:33.000Z",
+   "toTs": "2026-12-15T23:35:29.000Z",
+   "swaps": 46,
+   "wethVolume": 8.4681,
+   "feePerUnitL": 7.44141585028226e-8,
+   "lastTick": 92182
+  },
+  {
+   "fromBlock": 139058148,
+   "toBlock": 139076147,
+   "fromTs": "2026-12-15T23:35:29.000Z",
+   "toTs": "2026-12-16T00:07:00.000Z",
+   "swaps": 58,
+   "wethVolume": 8.4867,
+   "feePerUnitL": 7.469396485130139e-8,
+   "lastTick": 92158
+  },
+  {
+   "fromBlock": 139076148,
+   "toBlock": 139094147,
+   "fromTs": "2026-12-16T00:07:00.000Z",
+   "toTs": "2026-12-16T00:38:08.000Z",
+   "swaps": 96,
+   "wethVolume": 17.8728,
+   "feePerUnitL": 2.6306174704005583e-7,
+   "lastTick": 92010
+  },
+  {
+   "fromBlock": 139094148,
+   "toBlock": 139112147,
+   "fromTs": "2026-12-16T00:38:08.000Z",
+   "toTs": "2026-12-16T01:09:41.000Z",
+   "swaps": 43,
+   "wethVolume": 4.417,
+   "feePerUnitL": 1.3274325925598418e-7,
+   "lastTick": 92073
+  },
+  {
+   "fromBlock": 139112148,
+   "toBlock": 139130147,
+   "fromTs": "2026-12-16T01:09:41.000Z",
+   "toTs": "2026-12-16T01:42:13.000Z",
+   "swaps": 68,
+   "wethVolume": 15.4499,
+   "feePerUnitL": 1.795618810025131e-7,
+   "lastTick": 92055
+  },
+  {
+   "fromBlock": 139130148,
+   "toBlock": 139148147,
+   "fromTs": "2026-12-16T01:42:13.000Z",
+   "toTs": "2026-12-16T02:15:04.000Z",
+   "swaps": 25,
+   "wethVolume": 2.9398,
+   "feePerUnitL": 1.0917418791562496e-7,
+   "lastTick": 91969
+  },
+  {
+   "fromBlock": 139148148,
+   "toBlock": 139166147,
+   "fromTs": "2026-12-16T02:15:04.000Z",
+   "toTs": "2026-12-16T02:47:00.000Z",
+   "swaps": 145,
+   "wethVolume": 17.5147,
+   "feePerUnitL": 6.459546510348378e-7,
+   "lastTick": 91736
+  },
+  {
+   "fromBlock": 139166148,
+   "toBlock": 139184147,
+   "fromTs": "2026-12-16T02:47:00.000Z",
+   "toTs": "2026-12-16T03:19:22.000Z",
+   "swaps": 154,
+   "wethVolume": 21.4659,
+   "feePerUnitL": 3.9990750240704854e-7,
+   "lastTick": 91754
+  },
+  {
+   "fromBlock": 139184148,
+   "toBlock": 139202147,
+   "fromTs": "2026-12-16T03:19:22.000Z",
+   "toTs": "2026-12-16T03:52:21.000Z",
+   "swaps": 202,
+   "wethVolume": 34.0407,
+   "feePerUnitL": 9.565669410815766e-7,
+   "lastTick": 91592
+  },
+  {
+   "fromBlock": 139202148,
+   "toBlock": 139220147,
+   "fromTs": "2026-12-16T03:52:21.000Z",
+   "toTs": "2026-12-16T04:25:45.000Z",
+   "swaps": 133,
+   "wethVolume": 26.532,
+   "feePerUnitL": 3.2602076749281704e-7,
+   "lastTick": 91682
+  },
+  {
+   "fromBlock": 139220148,
+   "toBlock": 139238147,
+   "fromTs": "2026-12-16T04:25:45.000Z",
+   "toTs": "2026-12-16T04:58:47.000Z",
+   "swaps": 143,
+   "wethVolume": 25.4671,
+   "feePerUnitL": 4.0518832562854154e-7,
+   "lastTick": 91673
+  },
+  {
+   "fromBlock": 139238148,
+   "toBlock": 139256147,
+   "fromTs": "2026-12-16T04:58:47.000Z",
+   "toTs": "2026-12-16T05:31:04.000Z",
+   "swaps": 97,
+   "wethVolume": 17.9672,
+   "feePerUnitL": 5.167129732221881e-7,
+   "lastTick": 91459
+  },
+  {
+   "fromBlock": 139256148,
+   "toBlock": 139274147,
+   "fromTs": "2026-12-16T05:31:04.000Z",
+   "toTs": "2026-12-16T06:03:29.000Z",
+   "swaps": 110,
+   "wethVolume": 14.097,
+   "feePerUnitL": 6.261491168800912e-7,
+   "lastTick": 91416
+  },
+  {
+   "fromBlock": 139274148,
+   "toBlock": 139292147,
+   "fromTs": "2026-12-16T06:03:29.000Z",
+   "toTs": "2026-12-16T06:35:40.000Z",
+   "swaps": 130,
+   "wethVolume": 16.4382,
+   "feePerUnitL": 5.866075034765871e-7,
+   "lastTick": 91491
+  },
+  {
+   "fromBlock": 139292148,
+   "toBlock": 139310147,
+   "fromTs": "2026-12-16T06:35:40.000Z",
+   "toTs": "2026-12-16T07:07:05.000Z",
+   "swaps": 82,
+   "wethVolume": 14.2848,
+   "feePerUnitL": 4.395192614780584e-7,
+   "lastTick": 91557
+  },
+  {
+   "fromBlock": 139310148,
+   "toBlock": 139328147,
+   "fromTs": "2026-12-16T07:07:05.000Z",
+   "toTs": "2026-12-16T07:38:22.000Z",
+   "swaps": 84,
+   "wethVolume": 12.433,
+   "feePerUnitL": 2.1224569133526241e-7,
+   "lastTick": 91655
+  },
+  {
+   "fromBlock": 139328148,
+   "toBlock": 139346147,
+   "fromTs": "2026-12-16T07:38:22.000Z",
+   "toTs": "2026-12-16T08:09:32.000Z",
+   "swaps": 77,
+   "wethVolume": 12.8542,
+   "feePerUnitL": 1.4077067174683327e-7,
+   "lastTick": 91714
+  },
+  {
+   "fromBlock": 139346148,
+   "toBlock": 139364147,
+   "fromTs": "2026-12-16T08:09:32.000Z",
+   "toTs": "2026-12-16T08:40:41.000Z",
+   "swaps": 61,
+   "wethVolume": 17.8755,
+   "feePerUnitL": 2.2855743484215574e-7,
+   "lastTick": 91703
+  },
+  {
+   "fromBlock": 139364148,
+   "toBlock": 139382147,
+   "fromTs": "2026-12-16T08:40:41.000Z",
+   "toTs": "2026-12-16T09:11:37.000Z",
+   "swaps": 54,
+   "wethVolume": 10.9711,
+   "feePerUnitL": 1.62304399616908e-7,
+   "lastTick": 91780
+  },
+  {
+   "fromBlock": 139382148,
+   "toBlock": 139400147,
+   "fromTs": "2026-12-16T09:11:37.000Z",
+   "toTs": "2026-12-16T09:43:03.000Z",
+   "swaps": 50,
+   "wethVolume": 4.9463,
+   "feePerUnitL": 1.7904696496336263e-7,
+   "lastTick": 91827
+  },
+  {
+   "fromBlock": 139400148,
+   "toBlock": 139418147,
+   "fromTs": "2026-12-16T09:43:03.000Z",
+   "toTs": "2026-12-16T10:15:08.000Z",
+   "swaps": 96,
+   "wethVolume": 18.7443,
+   "feePerUnitL": 2.823087060014942e-7,
+   "lastTick": 91666
+  },
+  {
+   "fromBlock": 139418148,
+   "toBlock": 139436147,
+   "fromTs": "2026-12-16T10:15:08.000Z",
+   "toTs": "2026-12-16T10:46:29.000Z",
+   "swaps": 51,
+   "wethVolume": 12.7596,
+   "feePerUnitL": 1.3926412811359578e-7,
+   "lastTick": 91669
+  },
+  {
+   "fromBlock": 139436148,
+   "toBlock": 139454147,
+   "fromTs": "2026-12-16T10:46:29.000Z",
+   "toTs": "2026-12-16T11:18:13.000Z",
+   "swaps": 134,
+   "wethVolume": 20.7774,
+   "feePerUnitL": 3.6004492249472304e-7,
+   "lastTick": 91597
+  },
+  {
+   "fromBlock": 139454148,
+   "toBlock": 139472147,
+   "fromTs": "2026-12-16T11:18:13.000Z",
+   "toTs": "2026-12-16T11:50:01.000Z",
+   "swaps": 112,
+   "wethVolume": 19.227,
+   "feePerUnitL": 2.255441617215742e-7,
+   "lastTick": 91644
+  },
+  {
+   "fromBlock": 139472148,
+   "toBlock": 139490147,
+   "fromTs": "2026-12-16T11:50:01.000Z",
+   "toTs": "2026-12-16T12:21:40.000Z",
+   "swaps": 180,
+   "wethVolume": 26.5737,
+   "feePerUnitL": 3.0069018539326576e-7,
+   "lastTick": 91615
+  },
+  {
+   "fromBlock": 139490148,
+   "toBlock": 139508147,
+   "fromTs": "2026-12-16T12:21:40.000Z",
+   "toTs": "2026-12-16T12:52:51.000Z",
+   "swaps": 128,
+   "wethVolume": 17.1039,
+   "feePerUnitL": 3.2536209555182346e-7,
+   "lastTick": 91867
+  },
+  {
+   "fromBlock": 139508148,
+   "toBlock": 139526147,
+   "fromTs": "2026-12-16T12:52:51.000Z",
+   "toTs": "2026-12-16T13:23:55.000Z",
+   "swaps": 35,
+   "wethVolume": 4.2067,
+   "feePerUnitL": 1.5299800294849483e-7,
+   "lastTick": 91955
+  },
+  {
+   "fromBlock": 139526148,
+   "toBlock": 139544147,
+   "fromTs": "2026-12-16T13:23:55.000Z",
+   "toTs": "2026-12-16T13:55:05.000Z",
+   "swaps": 45,
+   "wethVolume": 4.1623,
+   "feePerUnitL": 1.5140494602724213e-7,
+   "lastTick": 91835
+  },
+  {
+   "fromBlock": 139544148,
+   "toBlock": 139562147,
+   "fromTs": "2026-12-16T13:55:05.000Z",
+   "toTs": "2026-12-16T14:26:05.000Z",
+   "swaps": 59,
+   "wethVolume": 8.0182,
+   "feePerUnitL": 2.0788637927577342e-7,
+   "lastTick": 91778
+  },
+  {
+   "fromBlock": 139562148,
+   "toBlock": 139580147,
+   "fromTs": "2026-12-16T14:26:05.000Z",
+   "toTs": "2026-12-16T14:56:17.000Z",
+   "swaps": 152,
+   "wethVolume": 21.636,
+   "feePerUnitL": 5.539728093376649e-7,
+   "lastTick": 91897
+  },
+  {
+   "fromBlock": 139580148,
+   "toBlock": 139598147,
+   "fromTs": "2026-12-16T14:56:17.000Z",
+   "toTs": "2026-12-16T15:26:31.000Z",
+   "swaps": 112,
+   "wethVolume": 13.4405,
+   "feePerUnitL": 3.2557412271567285e-7,
+   "lastTick": 91758
+  },
+  {
+   "fromBlock": 139598148,
+   "toBlock": 139616147,
+   "fromTs": "2026-12-16T15:26:31.000Z",
+   "toTs": "2026-12-16T15:56:48.000Z",
+   "swaps": 57,
+   "wethVolume": 7.0856,
+   "feePerUnitL": 1.326589334659501e-7,
+   "lastTick": 91730
+  },
+  {
+   "fromBlock": 139616148,
+   "toBlock": 139634147,
+   "fromTs": "2026-12-16T15:56:48.000Z",
+   "toTs": "2026-12-16T16:27:03.000Z",
+   "swaps": 89,
+   "wethVolume": 9.1136,
+   "feePerUnitL": 2.5656417899571823e-7,
+   "lastTick": 91778
+  },
+  {
+   "fromBlock": 139634148,
+   "toBlock": 139652147,
+   "fromTs": "2026-12-16T16:27:03.000Z",
+   "toTs": "2026-12-16T16:57:21.000Z",
+   "swaps": 101,
+   "wethVolume": 11.4217,
+   "feePerUnitL": 2.290470885553709e-7,
+   "lastTick": 91659
+  },
+  {
+   "fromBlock": 139652148,
+   "toBlock": 139670147,
+   "fromTs": "2026-12-16T16:57:21.000Z",
+   "toTs": "2026-12-16T17:27:55.000Z",
+   "swaps": 166,
+   "wethVolume": 28.0236,
+   "feePerUnitL": 5.79044166402428e-7,
+   "lastTick": 91842
+  },
+  {
+   "fromBlock": 139670148,
+   "toBlock": 139688147,
+   "fromTs": "2026-12-16T17:27:55.000Z",
+   "toTs": "2026-12-16T17:58:39.000Z",
+   "swaps": 55,
+   "wethVolume": 12.1746,
+   "feePerUnitL": 1.7565657904038548e-7,
+   "lastTick": 91901
+  },
+  {
+   "fromBlock": 139688148,
+   "toBlock": 139706147,
+   "fromTs": "2026-12-16T17:58:39.000Z",
+   "toTs": "2026-12-16T18:29:54.000Z",
+   "swaps": 41,
+   "wethVolume": 5.5291,
+   "feePerUnitL": 2.3605715300888324e-7,
+   "lastTick": 92087
+  },
+  {
+   "fromBlock": 139706148,
+   "toBlock": 139724147,
+   "fromTs": "2026-12-16T18:29:55.000Z",
+   "toTs": "2026-12-16T19:00:37.000Z",
+   "swaps": 124,
+   "wethVolume": 19.585,
+   "feePerUnitL": 2.674154042173691e-7,
+   "lastTick": 91936
+  },
+  {
+   "fromBlock": 139724148,
+   "toBlock": 139742147,
+   "fromTs": "2026-12-16T19:00:37.000Z",
+   "toTs": "2026-12-16T19:31:45.000Z",
+   "swaps": 88,
+   "wethVolume": 17.1667,
+   "feePerUnitL": 2.0687905187841066e-7,
+   "lastTick": 91821
+  },
+  {
+   "fromBlock": 139742148,
+   "toBlock": 139760147,
+   "fromTs": "2026-12-16T19:31:45.000Z",
+   "toTs": "2026-12-16T20:02:47.000Z",
+   "swaps": 98,
+   "wethVolume": 8.9553,
+   "feePerUnitL": 3.4497819934854473e-7,
+   "lastTick": 91775
   }
  ],
  "dailyReadings": [
@@ -43605,13 +44565,33 @@
   },
   {
    "date": "2026-12-14",
-   "yieldPctPerDay": null,
-   "feePerUnitL": 0.000009950734136647445,
-   "valuePerL": 0.002804381744136169,
-   "hoursCovered": 18.1,
-   "complete": false,
-   "swaps": 2716,
-   "wethVolume": 405.4991
+   "yieldPctPerDay": 0.459,
+   "feePerUnitL": 0.00001285540662919325,
+   "valuePerL": 0.002801018672440554,
+   "hoursCovered": 24.3,
+   "complete": true,
+   "swaps": 3653,
+   "wethVolume": 560.8099
+  },
+  {
+   "date": "2026-12-15",
+   "yieldPctPerDay": 0.4796,
+   "feePerUnitL": 0.00001378330250375566,
+   "valuePerL": 0.002873646792828368,
+   "hoursCovered": 23.7,
+   "complete": true,
+   "swaps": 3959,
+   "wethVolume": 523.8474
+  },
+  {
+   "date": "2026-12-16",
+   "yieldPctPerDay": 0.4022,
+   "feePerUnitL": 0.000012038138459766134,
+   "valuePerL": 0.00299301083154921,
+   "hoursCovered": 20.5,
+   "complete": true,
+   "swaps": 3735,
+   "wethVolume": 581.7587
   }
  ],
  "method": "Incremental Swap-log scan; fee_per_unit_L summed PER SWAP against each swap's own active liquidity; daily reading = day's fee_per_unit_L / value of one unit of L on the position's range at the day's last scanned tick; a day counts only at >= 20 of 24 hours covered. lpShare uses the worse protocol-fee nibble. Falsifier cadence: three consecutive COMPLETE daily readings under the declared 0.25%/day."
