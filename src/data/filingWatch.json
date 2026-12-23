@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797910043416,
+ "generatedAt": 1797992628660,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -96,7 +96,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "AMAT",
@@ -112,7 +112,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1006
   },
   {
    "symbol": "AMD",
@@ -160,7 +160,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "APLD",
@@ -238,7 +238,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1005
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "BA",
@@ -290,6 +290,22 @@
    "cik": "0001829311",
    "registrant": "BITMINE IMMERSION TECHNOLOGIES, INC.",
    "hits": [
+    {
+     "form": "DEFA14A",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001493152-26-057924",
+     "primaryDocument": "formdefa14a.htm",
+     "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "DEF 14A",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001493152-26-057915",
+     "primaryDocument": "formdef14a.htm",
+     "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-12-21",
@@ -355,7 +371,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 369
+   "recentFilingsSeen": 371
   },
   {
    "symbol": "BSX",
@@ -427,6 +443,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001868275-26-000134",
+     "primaryDocument": "ceg-20261222.htm",
+     "filer": "Constellation Energy Corp",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-09",
      "accessionNumber": "0001868275-26-000125",
      "primaryDocument": "ceg-20261209.htm",
@@ -442,7 +466,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 414
+   "recentFilingsSeen": 415
   },
   {
    "symbol": "CFG",
@@ -576,7 +600,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "CRM",
@@ -678,7 +702,7 @@
    "cik": "0001041130",
    "registrant": "SPDR DOW JONES INDUSTRIAL AVERAGE ETF TRUST",
    "hits": [],
-   "recentFilingsSeen": 292
+   "recentFilingsSeen": 293
   },
   {
    "symbol": "DUK",
@@ -734,7 +758,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "FCX",
@@ -885,6 +909,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001859392-26-000122",
+     "primaryDocument": "glxy-20261222.htm",
+     "filer": "Galaxy Digital Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-15",
      "accessionNumber": "0001859392-26-000119",
      "primaryDocument": "glxy-20261215.htm",
@@ -892,7 +924,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 306
+   "recentFilingsSeen": 307
   },
   {
    "symbol": "GOLD",
@@ -915,6 +947,94 @@
    "cik": "0000886982",
    "registrant": "GOLDMAN SACHS GROUP INC",
    "hits": [
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0000950103-26-019657",
+     "primaryDocument": "dp258216_424b3-spar4ve.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506605",
+     "primaryDocument": "mobu_addendum_december_2.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0000950103-26-019650",
+     "primaryDocument": "dp258222_424b3-spar35v6.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0000950103-26-019648",
+     "primaryDocument": "dp258220_424b3-spar4v6.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0000950103-26-019643",
+     "primaryDocument": "dp258217_424b3-spar4v4.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506536",
+     "primaryDocument": "ndxt_december_2026.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506514",
+     "primaryDocument": "spxfp_note_december_2026.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506511",
+     "primaryDocument": "djiafp_supplement_decemb.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506496",
+     "primaryDocument": "spxvprcu_december_2026.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506484",
+     "primaryDocument": "spxfvpre_supplement_-_de.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506478",
+     "primaryDocument": "spxt5ue_december_2026.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "424B3",
      "filingDate": "2026-12-02",
@@ -1036,7 +1156,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16753
+   "recentFilingsSeen": 16780
   },
   {
    "symbol": "HAL",
@@ -1107,7 +1227,7 @@
    "cik": "0001783879",
    "registrant": "Robinhood Markets, Inc.",
    "hits": [],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "HUT",
@@ -1178,6 +1298,22 @@
    "registrant": "IonQ, Inc.",
    "hits": [
     {
+     "form": "424B7",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506084",
+     "primaryDocument": "ionq-20261222.htm",
+     "filer": "IonQ, Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001193125-26-506080",
+     "primaryDocument": "ionq-20261222.htm",
+     "filer": "IonQ, Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
      "form": "8-K",
      "filingDate": "2026-11-13",
      "accessionNumber": "0001193125-26-461016",
@@ -1194,7 +1330,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 643
+   "recentFilingsSeen": 645
   },
   {
    "symbol": "IREN",
@@ -1454,7 +1590,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18158
+   "recentFilingsSeen": 18184
   },
   {
    "symbol": "MSFT",
@@ -1566,7 +1702,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "MTB",
@@ -1762,7 +1898,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 549
+   "recentFilingsSeen": 550
   },
   {
    "symbol": "ORCL",
@@ -1824,7 +1960,7 @@
    "cik": "0001321655",
    "registrant": "Palantir Technologies Inc.",
    "hits": [],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "PURR",
@@ -2018,7 +2154,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "SO",
@@ -2042,7 +2178,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "SPY",
@@ -2366,6 +2502,14 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-22",
+     "accessionNumber": "0001140361-26-049274",
+     "primaryDocument": "ef20088413_8k.htm",
+     "filer": "Vistra Corp.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-21",
      "accessionNumber": "0001140361-26-048913",
      "primaryDocument": "ef20088225_8k.htm",
@@ -2397,7 +2541,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1006
+   "recentFilingsSeen": 1008
   },
   {
    "symbol": "WMT",
@@ -2452,7 +2596,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "FRMI",
