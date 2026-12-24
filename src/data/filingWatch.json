@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797992628660,
+ "generatedAt": 1798080154189,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -112,7 +112,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1006
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "AMD",
@@ -238,7 +238,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1007
   },
   {
    "symbol": "BA",
@@ -434,7 +434,7 @@
    "cik": "0001899123",
    "registrant": "Bitdeer Technologies Group",
    "hits": [],
-   "recentFilingsSeen": 294
+   "recentFilingsSeen": 295
   },
   {
    "symbol": "CEG",
@@ -480,7 +480,7 @@
    "cik": "0001819989",
    "registrant": "Cipher Digital Inc.",
    "hits": [],
-   "recentFilingsSeen": 642
+   "recentFilingsSeen": 646
   },
   {
    "symbol": "CLSK",
@@ -560,7 +560,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 695
+   "recentFilingsSeen": 697
   },
   {
    "symbol": "COST",
@@ -616,7 +616,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1007
   },
   {
    "symbol": "CSX",
@@ -900,7 +900,7 @@
    "cik": "0000882095",
    "registrant": "GILEAD SCIENCES, INC.",
    "hits": [],
-   "recentFilingsSeen": 1010
+   "recentFilingsSeen": 1011
   },
   {
    "symbol": "GLXY",
@@ -947,6 +947,14 @@
    "cik": "0000886982",
    "registrant": "GOLDMAN SACHS GROUP INC",
    "hits": [
+    {
+     "form": "424B3",
+     "filingDate": "2026-12-23",
+     "accessionNumber": "0001193125-26-508451",
+     "primaryDocument": "blackrock_addendum_decem.htm",
+     "filer": "GOLDMAN SACHS GROUP INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "424B3",
      "filingDate": "2026-12-22",
@@ -1156,7 +1164,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16780
+   "recentFilingsSeen": 16805
   },
   {
    "symbol": "HAL",
@@ -1226,8 +1234,17 @@
    "symbol": "HOOD",
    "cik": "0001783879",
    "registrant": "Robinhood Markets, Inc.",
-   "hits": [],
-   "recentFilingsSeen": 1000
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-23",
+     "accessionNumber": "0001783879-26-000181",
+     "primaryDocument": "hood-20261217.htm",
+     "filer": "Robinhood Markets, Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "HUT",
@@ -1325,7 +1342,7 @@
      "form": "424B7",
      "filingDate": "2026-11-13",
      "accessionNumber": "0001193125-26-461012",
-     "primaryDocument": "ionq_exfilingfees.htm",
+     "primaryDocument": "ionq-20261113.htm",
      "filer": "IonQ, Inc.",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1590,7 +1607,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18184
+   "recentFilingsSeen": 18119
   },
   {
    "symbol": "MSFT",
@@ -1702,7 +1719,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1004
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "MTB",
@@ -1725,6 +1742,14 @@
    "cik": "0000723125",
    "registrant": "MICRON TECHNOLOGY INC",
    "hits": [
+    {
+     "form": "DEFA14A",
+     "filingDate": "2026-12-23",
+     "accessionNumber": "0001104659-26-140314",
+     "primaryDocument": "tm2632310d1_defa14a.htm",
+     "filer": "MICRON TECHNOLOGY INC",
+     "filer_basis": "registrant (self-filed species)"
+    },
     {
      "form": "8-K",
      "filingDate": "2026-12-17",
@@ -1750,7 +1775,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "NEE",
@@ -2154,7 +2179,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1008
   },
   {
    "symbol": "SO",
@@ -2178,7 +2203,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "SPY",
@@ -2271,7 +2296,7 @@
    "cik": "0001046179",
    "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
    "hits": [],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "TXN",
@@ -2596,7 +2621,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "FRMI",
