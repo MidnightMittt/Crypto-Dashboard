@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798080154189,
+ "generatedAt": 1798166320154,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -361,14 +361,6 @@
      "primaryDocument": "form8-k.htm",
      "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001493152-26-050647",
-     "primaryDocument": "form8-k.htm",
-     "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 371
@@ -454,14 +446,6 @@
      "filingDate": "2026-12-09",
      "accessionNumber": "0001868275-26-000125",
      "primaryDocument": "ceg-20261209.htm",
-     "filer": "Constellation Energy Corp",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001868275-26-000116",
-     "primaryDocument": "ceg-20261109.htm",
      "filer": "Constellation Energy Corp",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -600,7 +584,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "CRM",
@@ -616,7 +600,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1007
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "CSX",
@@ -804,14 +788,6 @@
      "primaryDocument": "tm2631206d1_8k.htm",
      "filer": "FEDEX CORP",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001104659-26-124508",
-     "primaryDocument": "tm2629226d1_8k.htm",
-     "filer": "FEDEX CORP",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1002
@@ -900,7 +876,7 @@
    "cik": "0000882095",
    "registrant": "GILEAD SCIENCES, INC.",
    "hits": [],
-   "recentFilingsSeen": 1011
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "GLXY",
@@ -1244,7 +1220,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "HUT",
@@ -1565,14 +1541,6 @@
      "primaryDocument": "eh260855638_8k.htm",
      "filer": "MARA Holdings, Inc.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001507605-26-000026",
-     "primaryDocument": "mara-20261109.htm",
-     "filer": "MARA Holdings, Inc.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -1637,14 +1605,6 @@
      "primaryDocument": "w1125263px14a6g.htm",
      "filer": "AZZAD ASSET MANAGEMENT INC /ADV",
      "filer_basis": "FILED BY header"
-    },
-    {
-     "form": "DEFA14A",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001193125-26-453698",
-     "primaryDocument": "d136896ddefa14a.htm",
-     "filer": "MICROSOFT CORP",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1004
@@ -1707,14 +1667,6 @@
      "filingDate": "2026-11-16",
      "accessionNumber": "0001193125-26-462151",
      "primaryDocument": "mstr-20261116.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001193125-26-452693",
-     "primaryDocument": "mstr-20261109.htm",
      "filer": "Strategy Inc",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -2082,14 +2034,6 @@
      "primaryDocument": "form8-k.htm",
      "filer": "Sharplink, Inc.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001493152-26-050719",
-     "primaryDocument": "form8-k.htm",
-     "filer": "Sharplink, Inc.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 247
@@ -2127,14 +2071,6 @@
      "filingDate": "2026-11-12",
      "accessionNumber": "0001193125-26-456746",
      "primaryDocument": "d130223dexfilingfees.htm",
-     "filer": "SCHWAB CHARLES CORP",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B5",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001193125-26-452773",
-     "primaryDocument": "d130223d424b5.htm",
      "filer": "SCHWAB CHARLES CORP",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -2179,7 +2115,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1008
+   "recentFilingsSeen": 1003
   },
   {
    "symbol": "SO",
@@ -2203,7 +2139,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "SPY",
@@ -2216,16 +2152,7 @@
    "symbol": "SYK",
    "cik": "0000310764",
    "registrant": "STRYKER CORP",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001193125-26-453635",
-     "primaryDocument": "d101928d8k.htm",
-     "filer": "STRYKER CORP",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1009
   },
   {
@@ -2296,22 +2223,13 @@
    "cik": "0001046179",
    "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
    "hits": [],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "TXN",
    "cik": "0000097476",
    "registrant": "TEXAS INSTRUMENTS INC",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001193125-26-453606",
-     "primaryDocument": "d180182d8k.htm",
-     "filer": "TEXAS INSTRUMENTS INC",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1004
   },
   {
@@ -2546,22 +2464,6 @@
      "filingDate": "2026-11-16",
      "accessionNumber": "0001140361-26-044139",
      "primaryDocument": "ef20085745_8k.htm",
-     "filer": "Vistra Corp.",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001140361-26-042795",
-     "primaryDocument": "ef20085053_8k.htm",
-     "filer": "Vistra Corp.",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B7",
-     "filingDate": "2026-11-09",
-     "accessionNumber": "0001140361-26-042789",
-     "primaryDocument": "ny20084968x1_424b7.htm",
      "filer": "Vistra Corp.",
      "filer_basis": "registrant (self-filed species)"
     }
