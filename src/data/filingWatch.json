@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798166320154,
+ "generatedAt": 1798251982612,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -574,14 +574,6 @@
      "primaryDocument": "cost-20261209.htm",
      "filer": "COSTCO WHOLESALE CORP /NEW",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0000909832-26-000134",
-     "primaryDocument": "cost-20261107.htm",
-     "filer": "COSTCO WHOLESALE CORP /NEW",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -730,14 +722,6 @@
      "filingDate": "2026-11-17",
      "accessionNumber": "0001104659-26-128747",
      "primaryDocument": "tm2629986d1_8k.htm",
-     "filer": "Duke Energy CORP",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001104659-26-124699",
-     "primaryDocument": "tm2629239d1_8k.htm",
      "filer": "Duke Energy CORP",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1966,14 +1950,6 @@
      "primaryDocument": "tm2629667d1_8k.htm",
      "filer": "QUALCOMM INC/DE",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B5",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001104659-26-125254",
-     "primaryDocument": "tm2629187-2_424b5.htm",
-     "filer": "QUALCOMM INC/DE",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1003
@@ -2375,46 +2351,6 @@
      "form": "424B3",
      "filingDate": "2026-11-12",
      "accessionNumber": "0001918704-26-035499",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001918704-26-035287",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001918704-26-035284",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001918704-26-035282",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001918704-26-035281",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-11-10",
-     "accessionNumber": "0001918704-26-035225",
      "primaryDocument": "form424b3.htm",
      "filer": "US BANCORP \\DE\\",
      "filer_basis": "registrant (self-filed species)"

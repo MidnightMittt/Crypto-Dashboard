@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798166156686,
+  "generatedAt": 1798251818150,
   "source": "FRED fredgraph.csv (keyless)",
   "series": {
     "vix": "VIXCLS",

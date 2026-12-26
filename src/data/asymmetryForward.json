@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798166252934,
+ "generatedAt": 1798251922779,
  "declaration": {
   "id": "asymmetry-excursion-screen",
   "declaredOn": "2026-09-14",
@@ -3382,7 +3382,7 @@
    "sessionIndex": 230,
    "symbol": "ETHU",
    "ratio": 0.84,
-   "outcome": 32.497,
+   "outcome": 32.498,
    "status": "resolved"
   },
   {
@@ -4646,7 +4646,7 @@
    "sessionIndex": 231,
    "symbol": "MDT",
    "ratio": 0.97,
-   "outcome": -6.091,
+   "outcome": -6.09,
    "status": "resolved"
   },
   {
@@ -8934,7 +8934,7 @@
    "sessionIndex": 235,
    "symbol": "SOLT",
    "ratio": 0.83,
-   "outcome": -10.846,
+   "outcome": -10.847,
    "status": "resolved"
   },
   {
