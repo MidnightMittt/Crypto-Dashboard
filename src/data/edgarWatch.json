@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798251923511,
+ "generatedAt": 1798517901715,
  "cik": "0002071778",
  "registrant": "Fermi Inc.",
  "source": "SEC submissions API, https://data.sec.gov/submissions/CIK0002071778.json",
@@ -397,5 +397,5 @@
    "primaryDocument": "ea0288360-prec14a_fermi.htm"
   }
  ],
- "recentFilingsSeen": 199
+ "recentFilingsSeen": 200
 }
