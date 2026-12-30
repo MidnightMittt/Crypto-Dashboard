@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798517761783,
+  "generatedAt": 1798598620349,
   "entries": [
     {
       "symbol": "APLD",
@@ -68,10 +68,42 @@
     {
       "symbol": "BKR",
       "date": "2027-01-25"
+    },
+    {
+      "symbol": "RTX",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "TXN",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "NEE",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "UNP",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "BA",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "UPS",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "NOC",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "HAL",
+      "date": "2027-01-26"
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-25",
+    "throughDate": "2027-01-26",
     "universe": [
       "ABT",
       "ADBE",
