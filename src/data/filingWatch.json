@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798598806966,
+ "generatedAt": 1798685116490,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -72,7 +72,7 @@
    "cik": "0000002809",
    "registrant": "AGNICO EAGLE MINES LTD",
    "hits": [],
-   "recentFilingsSeen": 788
+   "recentFilingsSeen": 790
   },
   {
    "symbol": "AEP",
@@ -543,7 +543,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 697
+   "recentFilingsSeen": 698
   },
   {
    "symbol": "COST",
@@ -575,7 +575,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "CRM",
@@ -670,7 +670,7 @@
    "cik": "0000313616",
    "registrant": "DANAHER CORP /DE/",
    "hits": [],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "DIA",
@@ -798,6 +798,22 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-30",
+     "accessionNumber": "0001213900-26-134036",
+     "primaryDocument": "ea0316902-8k_fermi.htm",
+     "filer": "Fermi Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-30",
+     "accessionNumber": "0001213900-26-133866",
+     "primaryDocument": "ea0316765-8k_fermi.htm",
+     "filer": "Fermi Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-28",
      "accessionNumber": "0001213900-26-133083",
      "primaryDocument": "ea0316549-8k_fermi.htm",
@@ -821,7 +837,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 200
+   "recentFilingsSeen": 203
   },
   {
    "symbol": "FTI",
@@ -1115,7 +1131,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16857
+   "recentFilingsSeen": 16895
   },
   {
    "symbol": "HAL",
@@ -1517,7 +1533,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18179
+   "recentFilingsSeen": 18228
   },
   {
    "symbol": "MSFT",
@@ -1817,7 +1833,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 550
+   "recentFilingsSeen": 553
   },
   {
    "symbol": "ORCL",
@@ -1879,7 +1895,7 @@
    "cik": "0001321655",
    "registrant": "Palantir Technologies Inc.",
    "hits": [],
-   "recentFilingsSeen": 1000
+   "recentFilingsSeen": 1001
   },
   {
    "symbol": "PURR",
@@ -1922,8 +1938,17 @@
    "symbol": "RIOT",
    "cik": "0001167419",
    "registrant": "Riot Platforms, Inc.",
-   "hits": [],
-   "recentFilingsSeen": 1001
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-30",
+     "accessionNumber": "0001104659-26-141708",
+     "primaryDocument": "riot-20261229x8k.htm",
+     "filer": "Riot Platforms, Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "ROST",
@@ -2025,7 +2050,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "SO",
@@ -2386,6 +2411,22 @@
    "hits": [
     {
      "form": "8-K",
+     "filingDate": "2026-12-30",
+     "accessionNumber": "0001213900-26-134036",
+     "primaryDocument": "ea0316902-8k_fermi.htm",
+     "filer": "Fermi Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-30",
+     "accessionNumber": "0001213900-26-133866",
+     "primaryDocument": "ea0316765-8k_fermi.htm",
+     "filer": "Fermi Inc.",
+     "filer_basis": "registrant (self-filed species)"
+    },
+    {
+     "form": "8-K",
      "filingDate": "2026-12-28",
      "accessionNumber": "0001213900-26-133083",
      "primaryDocument": "ea0316549-8k_fermi.htm",
@@ -2409,7 +2450,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 200
+   "recentFilingsSeen": 203
   }
  ],
  "unwatched": [

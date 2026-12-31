@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798598620349,
+  "generatedAt": 1798684940736,
   "entries": [
     {
       "symbol": "APLD",
@@ -66,10 +66,6 @@
       "date": "2027-01-22"
     },
     {
-      "symbol": "BKR",
-      "date": "2027-01-25"
-    },
-    {
       "symbol": "RTX",
       "date": "2027-01-26"
     },
@@ -100,10 +96,46 @@
     {
       "symbol": "HAL",
       "date": "2027-01-26"
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "ASML",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "LRCX",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "DHR",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "SCCO",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "GD",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "NOW",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "BKR",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "NVR",
+      "date": "2027-01-27"
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-26",
+    "throughDate": "2027-01-27",
     "universe": [
       "ABT",
       "ADBE",
