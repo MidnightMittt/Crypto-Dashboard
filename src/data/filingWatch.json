@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798685116490,
+ "generatedAt": 1798771734721,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -39,16 +39,7 @@
    "symbol": "ABT",
    "cik": "0000001800",
    "registrant": "ABBOTT LABORATORIES",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001104659-26-127273",
-     "primaryDocument": "tm2629582d1_8k.htm",
-     "filer": "ABBOTT LABORATORIES",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1002
   },
   {
@@ -352,14 +343,6 @@
      "primaryDocument": "form8-k.htm",
      "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001493152-26-052063",
-     "primaryDocument": "form8-k.htm",
-     "filer": "BITMINE IMMERSION TECHNOLOGIES, INC.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 372
@@ -479,7 +462,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 800
+   "recentFilingsSeen": 804
   },
   {
    "symbol": "CME",
@@ -575,7 +558,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "CRM",
@@ -627,14 +610,6 @@
      "filingDate": "2026-11-20",
      "accessionNumber": "0001193125-26-469339",
      "primaryDocument": "d173220d8k.htm",
-     "filer": "DOMINION ENERGY, INC",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001193125-26-462496",
-     "primaryDocument": "d157968d8k.htm",
      "filer": "DOMINION ENERGY, INC",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -745,14 +720,6 @@
      "filingDate": "2026-11-18",
      "accessionNumber": "0000831259-26-000053",
      "primaryDocument": "fcx-20261117.htm",
-     "filer": "FREEPORT-MCMORAN INC",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001193125-26-462249",
-     "primaryDocument": "d161102d8k.htm",
      "filer": "FREEPORT-MCMORAN INC",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -905,16 +872,7 @@
    "symbol": "GOLD",
    "cik": "0001591588",
    "registrant": "Gold.com, Inc.",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001193125-26-463356",
-     "primaryDocument": "gold-20261112.htm",
-     "filer": "Gold.com, Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 719
   },
   {
@@ -1131,7 +1089,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 16895
+   "recentFilingsSeen": 16732
   },
   {
    "symbol": "HAL",
@@ -1155,7 +1113,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "HBAN",
@@ -1264,8 +1222,17 @@
    "symbol": "INTC",
    "cik": "0000050863",
    "registrant": "INTEL CORP",
-   "hits": [],
-   "recentFilingsSeen": 1001
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-31",
+     "accessionNumber": "0000050863-26-000199",
+     "primaryDocument": "intc-20261224.htm",
+     "filer": "INTEL CORP",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
+   "recentFilingsSeen": 1002
   },
   {
    "symbol": "IONQ",
@@ -1446,7 +1413,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1003
+   "recentFilingsSeen": 1004
   },
   {
    "symbol": "LRCX",
@@ -1491,14 +1458,6 @@
      "primaryDocument": "eh260856708_8k.htm",
      "filer": "MARA Holdings, Inc.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0000950142-26-003046",
-     "primaryDocument": "eh260855638_8k.htm",
-     "filer": "MARA Holdings, Inc.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -1533,7 +1492,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 18228
+   "recentFilingsSeen": 17927
   },
   {
    "symbol": "MSFT",
@@ -1627,14 +1586,6 @@
      "primaryDocument": "mstr-20261123.htm",
      "filer": "Strategy Inc",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001193125-26-462151",
-     "primaryDocument": "mstr-20261116.htm",
-     "filer": "Strategy Inc",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -1693,7 +1644,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1005
+   "recentFilingsSeen": 1007
   },
   {
    "symbol": "NEE",
@@ -1895,14 +1846,23 @@
    "cik": "0001321655",
    "registrant": "Palantir Technologies Inc.",
    "hits": [],
-   "recentFilingsSeen": 1001
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "PURR",
    "cik": "0002078856",
    "registrant": "Hyperliquid Strategies Inc",
-   "hits": [],
-   "recentFilingsSeen": 125
+   "hits": [
+    {
+     "form": "8-K",
+     "filingDate": "2026-12-31",
+     "accessionNumber": "0001193125-26-516388",
+     "primaryDocument": "purr-20261231.htm",
+     "filer": "Hyperliquid Strategies Inc",
+     "filer_basis": "registrant (self-filed species)"
+    }
+   ],
+   "recentFilingsSeen": 126
   },
   {
    "symbol": "QCOM",
@@ -2329,14 +2289,6 @@
      "primaryDocument": "ef20088225_8k.htm",
      "filer": "Vistra Corp.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0001140361-26-044139",
-     "primaryDocument": "ef20085745_8k.htm",
-     "filer": "Vistra Corp.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1008
@@ -2353,17 +2305,9 @@
      "primaryDocument": "wmt-20261119.htm",
      "filer": "Walmart Inc.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-16",
-     "accessionNumber": "0000104169-26-000165",
-     "primaryDocument": "wmt-20261113.htm",
-     "filer": "Walmart Inc.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1004
+   "recentFilingsSeen": 1005
   },
   {
    "symbol": "WPM",

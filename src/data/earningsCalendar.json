@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798684940736,
+  "generatedAt": 1798771600521,
   "entries": [
     {
       "symbol": "APLD",
@@ -8,6 +8,10 @@
     {
       "symbol": "BMNR",
       "date": "2027-01-12"
+    },
+    {
+      "symbol": "TSM",
+      "date": "2027-01-14"
     },
     {
       "symbol": "USB",
@@ -40,10 +44,6 @@
     {
       "symbol": "TFC",
       "date": "2027-01-20"
-    },
-    {
-      "symbol": "TSM",
-      "date": "2027-01-21"
     },
     {
       "symbol": "MS",
@@ -132,10 +132,38 @@
     {
       "symbol": "NVR",
       "date": "2027-01-27"
+    },
+    {
+      "symbol": "INTC",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "ABT",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "ISRG",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "CSX",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "FCX",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "HBAN",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "PHM",
+      "date": "2027-01-28"
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-27",
+    "throughDate": "2027-01-28",
     "universe": [
       "ABT",
       "ADBE",
