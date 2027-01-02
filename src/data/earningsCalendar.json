@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798771600521,
+  "generatedAt": 1798857849899,
   "entries": [
     {
       "symbol": "APLD",
@@ -160,10 +160,14 @@
     {
       "symbol": "PHM",
       "date": "2027-01-28"
+    },
+    {
+      "symbol": "REGN",
+      "date": "2027-01-29"
     }
   ],
   "sweep": {
-    "throughDate": "2027-01-28",
+    "throughDate": "2027-01-29",
     "universe": [
       "ABT",
       "ADBE",

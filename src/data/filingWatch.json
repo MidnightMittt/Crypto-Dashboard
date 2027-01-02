@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798771734721,
+ "generatedAt": 1798858025251,
  "source": "SEC submissions API, one request per CIK; FILED BY from ranged header fetches",
  "lookbackDays": 45,
  "species": {
@@ -391,14 +391,6 @@
      "primaryDocument": "tm2630016-2_424b5.htm",
      "filer": "BOSTON SCIENTIFIC CORP",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000885725-26-000073",
-     "primaryDocument": "bsx-20261117.htm",
-     "filer": "BOSTON SCIENTIFIC CORP",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -580,16 +572,7 @@
    "symbol": "CSX",
    "cik": "0000277948",
    "registrant": "CSX CORP",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000950103-26-017684",
-     "primaryDocument": "dp257074_8k.htm",
-     "filer": "CSX CORP",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1007
   },
   {
@@ -680,22 +663,6 @@
      "filingDate": "2026-11-19",
      "accessionNumber": "0001104659-26-130154",
      "primaryDocument": "tm2630241d1_8k.htm",
-     "filer": "Duke Energy CORP",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B5",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0001104659-26-128850",
-     "primaryDocument": "tm2629411-1_424b5.htm",
-     "filer": "Duke Energy CORP",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0001104659-26-128747",
-     "primaryDocument": "tm2629986d1_8k.htm",
      "filer": "Duke Energy CORP",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1135,24 +1102,7 @@
    "symbol": "HD",
    "cik": "0000354950",
    "registrant": "HOME DEPOT, INC.",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000354950-26-000184",
-     "primaryDocument": "hd-20261117.htm",
-     "filer": "HOME DEPOT, INC.",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000354950-26-000182",
-     "primaryDocument": "hd-20261113.htm",
-     "filer": "HOME DEPOT, INC.",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1000
   },
   {
@@ -1232,7 +1182,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1002
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "IONQ",
@@ -1403,14 +1353,6 @@
      "primaryDocument": "low-20261118.htm",
      "filer": "LOWES COMPANIES INC",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000060667-26-000122",
-     "primaryDocument": "low-20261113.htm",
-     "filer": "LOWES COMPANIES INC",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1004
@@ -1448,14 +1390,6 @@
      "filingDate": "2026-11-30",
      "accessionNumber": "0000950142-26-003169",
      "primaryDocument": "eh260859260_8k.htm",
-     "filer": "MARA Holdings, Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000950142-26-003100",
-     "primaryDocument": "eh260856708_8k.htm",
      "filer": "MARA Holdings, Inc.",
      "filer_basis": "registrant (self-filed species)"
     }
@@ -1727,14 +1661,6 @@
      "primaryDocument": "nvda-20261122.htm",
      "filer": "NVIDIA CORP",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0001045810-26-000088",
-     "primaryDocument": "nvda-20261117.htm",
-     "filer": "NVIDIA CORP",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1000
@@ -1758,14 +1684,6 @@
      "primaryDocument": "odfl-20261203.htm",
      "filer": "OLD DOMINION FREIGHT LINE, INC.",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000878927-26-000035",
-     "primaryDocument": "odfl-20261117.htm",
-     "filer": "OLD DOMINION FREIGHT LINE, INC.",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1005
@@ -1774,16 +1692,7 @@
    "symbol": "OKLO",
    "cik": "0001849056",
    "registrant": "Oklo Inc.",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0001849056-26-000055",
-     "primaryDocument": "oklo-20261111.htm",
-     "filer": "Oklo Inc.",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 553
   },
   {
@@ -2016,16 +1925,7 @@
    "symbol": "SO",
    "cik": "0000092122",
    "registrant": "SOUTHERN CO",
-   "hits": [
-    {
-     "form": "8-K",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0000092122-26-000082",
-     "primaryDocument": "so-20261112.htm",
-     "filer": "SOUTHERN CO",
-     "filer_basis": "registrant (self-filed species)"
-    }
-   ],
+   "hits": [],
    "recentFilingsSeen": 1000
   },
   {
@@ -2241,14 +2141,6 @@
      "primaryDocument": "form424b3.htm",
      "filer": "US BANCORP \\DE\\",
      "filer_basis": "registrant (self-filed species)"
-    },
-    {
-     "form": "424B3",
-     "filingDate": "2026-11-17",
-     "accessionNumber": "0001918704-26-035896",
-     "primaryDocument": "form424b3.htm",
-     "filer": "US BANCORP \\DE\\",
-     "filer_basis": "registrant (self-filed species)"
     }
    ],
    "recentFilingsSeen": 1012
@@ -2307,7 +2199,7 @@
      "filer_basis": "registrant (self-filed species)"
     }
    ],
-   "recentFilingsSeen": 1005
+   "recentFilingsSeen": 1000
   },
   {
    "symbol": "WPM",
